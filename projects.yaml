@@ -846,3 +846,9 @@ projects:
     category: ssi-sdks
     description: C#/.NET verifier for the Swiss E-ID (swiyu) Beta-ID using OpenID4VP and DCQL via the swiyu-verifier management API; NuGet library, REST API and Docker.
     license: "MIT"
+  - name: secuveri examples
+    github_id: secuveri/examples
+    homepage: https://secuveri.com
+    category: ssi-sdks
+    description: Example apps for identity and age verification with secuveri, including a swiyu playground for presenting Swiss E-ID Beta-ID credentials from the swiyu wallet.
+    license: "MIT"
