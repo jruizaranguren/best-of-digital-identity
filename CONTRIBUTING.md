@@ -48,6 +48,10 @@ Before opening an issue or pull request, please ensure that you adhere to the fo
 - Please create an individual issue or pull request for each project.
 - Please use the following title format for the issue or pull request: `Update project: project-name`.
 
+### Dead projects
+
+A project with no commits for more than 12 months is marked dead (💀). Once a month, a workflow opens a pull request that removes the dead projects. A dead project stays on the list only when it is named in [config/keep-dead.yaml](config/keep-dead.yaml) with a reason, for example a finished specification or a library that is still widely used. To ask for that, comment on the removal pull request or open an issue with the update project template.
+
 ## Project properties
 
 <table>

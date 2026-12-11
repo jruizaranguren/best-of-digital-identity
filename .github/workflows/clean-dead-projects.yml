@@ -1,0 +1,104 @@
+# Proposes removing the dead (💀) projects from projects.yaml once a month. Only when there is at
+# least one, it opens or refreshes a single pull request from the cleanup/dead-projects branch.
+# Projects in config/keep-dead.yaml are never proposed. See scripts/dead_projects.py.
+name: clean-dead-projects
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only write the report to the job summary, with no branch or pull request"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "0 8 2 * *" # The 2nd of every month at 8am UTC, after the first weekly update
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: clean-dead-projects
+
+env:
+  BRANCH: "cleanup/dead-projects"
+  DEFAULT_BRANCH: "main"
+  BOT_EMAIL: "actions@github.com"
+
+jobs:
+  clean-dead-projects:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ env.DEFAULT_BRANCH }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: install-pyyaml
+        run: python -m pip install pyyaml
+      - name: find-dead-projects
+        id: dead
+        env:
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          set -euo pipefail
+          args=(--report "$RUNNER_TEMP/body.md")
+          [ "$DRY_RUN" = "true" ] || args+=(--apply)
+          python scripts/dead_projects.py "${args[@]}"
+          cat "$RUNNER_TEMP/body.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: open-or-update-pull-request
+        if: ${{ inputs.dry_run != true }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEAD_COUNT: ${{ steps.dead.outputs.dead_count }}
+        run: |
+          set -euo pipefail
+          # The open pull request from this repository's own branch, not from a fork's branch of the same name.
+          pr=$(gh pr list --base "$DEFAULT_BRANCH" --state open --json number,headRefName,isCrossRepository \
+            --jq '[.[] | select(.headRefName == env.BRANCH and (.isCrossRepository | not))][0].number // empty')
+
+          # Anyone but the bot who authored or committed on the branch, amends and rebases included.
+          others=""
+          if git ls-remote --exit-code --heads origin "$BRANCH" > /dev/null; then
+            git fetch --quiet origin "$BRANCH"
+            others=$(git log --format='%ae%n%ce' "origin/$DEFAULT_BRANCH..origin/$BRANCH" | sort -u | { grep -vx "$BOT_EMAIL" || true; })
+          fi
+
+          if [ "$DEAD_COUNT" = "0" ]; then
+            echo "No dead projects."
+            if [ -n "$pr" ] && [ -n "$others" ]; then
+              gh pr comment "$pr" --body "No dead projects remain on \`$DEFAULT_BRANCH\`. This pull request has commits from someone else, so it was left open for a maintainer to close."
+            elif [ -n "$pr" ]; then
+              gh pr close "$pr" --delete-branch \
+                --comment "No dead projects remain: they became active again or were added to \`config/keep-dead.yaml\`."
+            fi
+            exit 0
+          fi
+
+          python scripts/projects_check.py
+          title="Remove dead projects: $(date -u '+%Y-%m')"
+
+          # Never force-push over someone else's commits.
+          if [ -n "$others" ]; then
+            if [ -z "$pr" ]; then
+              echo "::error::Branch $BRANCH has commits from someone else and no open pull request. Delete or merge it, then rerun."
+              exit 1
+            fi
+            { echo "The monthly run found the dead projects below, but left this branch alone because it has commits from someone else."; echo; cat "$RUNNER_TEMP/body.md"; } > "$RUNNER_TEMP/comment.md"
+            gh pr comment "$pr" --body-file "$RUNNER_TEMP/comment.md"
+            exit 0
+          fi
+
+          git config user.name "best-of update"
+          git config user.email "$BOT_EMAIL"
+          git checkout -B "$BRANCH"
+          git commit --all --message "$title"
+          git push --force origin "$BRANCH"
+
+          if [ -n "$pr" ]; then
+            gh pr edit "$pr" --title "$title" --body-file "$RUNNER_TEMP/body.md"
+          else
+            gh pr create --base "$DEFAULT_BRANCH" --head "$BRANCH" --title "$title" --body-file "$RUNNER_TEMP/body.md"
+          fi

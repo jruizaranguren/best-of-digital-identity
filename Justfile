@@ -7,6 +7,10 @@
 projects-check:
     python3 scripts/projects_check.py
 
+# List the dead (💀) projects from the newest history snapshot; --apply removes them, --help lists options
+dead-projects *args:
+    python3 scripts/dead_projects.py {{args}}
+
 # AGENTS
 ##############################################################################
 
