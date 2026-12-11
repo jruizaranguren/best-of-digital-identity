@@ -1,0 +1,69 @@
+# Settings for scripts/identity_explorer.py (`just identity-explorer`). Edit freely: the output goes
+# to .reports/, which git ignores, and the explore-identity skill reads it.
+
+thresholds:
+  # Same limits as the add-project vetting rules, so every candidate can be added as it is.
+  min_stars: 100
+  idle_months: 12
+  # Repositories kept per topic search, sorted by stars.
+  top: 30
+  # Topics taken from an issue's seed repositories, ranked by how many seeds share them. Topic
+  # links in the issue and the extra topics below are always searched, on top of these.
+  max_seed_topics: 10
+  # A topic coming only from seed repositories needs this many seeds sharing it.
+  min_seed_share: 2
+  # Topics taken from each existing category's profile for the gap search.
+  category_topics: 5
+  # A category topic needs this many listed projects to enter the gap search.
+  min_category_share: 3
+
+# Topics too generic to say anything about identity: languages, frameworks, platforms, events.
+stoplist:
+  - android
+  - api
+  - awesome
+  - awesome-list
+  - blockchain
+  - c
+  - compiler
+  - cpp
+  - cryptocurrency
+  - deep-learning
+  - docker
+  - ethereum
+  - flutter
+  - go
+  - golang
+  - hacktoberfest
+  - ios
+  - java
+  - javascript
+  - jetpack-compose
+  - kotlin
+  - kotlin-multiplatform
+  - kubernetes
+  - library
+  - linux
+  - machine-learning
+  - nodejs
+  - open-source
+  - python
+  - python3
+  - react
+  - react-native
+  - rust
+  - security
+  - swift
+  - swiftui
+  - typescript
+  - web3
+
+# Extra seed topics per issue number, added to the topics found in the issue itself. A starting
+# point: change them as the categories take shape.
+issues:
+  214:
+    extra_topics: [eudi-wallet, eudi, digital-wallet, identity-wallet, openid4vp, mdoc]
+  216:
+    extra_topics: [zero-knowledge, zero-knowledge-proofs, zkp, homomorphic-encryption, fhe, anonymous-credentials]
+  217:
+    extra_topics: [osint, osint-tool, username-checker, people-search, digital-footprint]

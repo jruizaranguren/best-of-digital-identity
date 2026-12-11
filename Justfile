@@ -11,6 +11,10 @@ projects-check:
 dead-projects *args:
     python3 scripts/dead_projects.py {{args}}
 
+# Collect topics and candidate projects for the open category issues into .reports/; --help lists options
+identity-explorer *args:
+    python3 scripts/identity_explorer.py {{args}}
+
 # AGENTS
 ##############################################################################
 

@@ -89,3 +89,6 @@ hs_err_pid*
 temp/*
 .DS_Store
 
+
+# Local reports, never committed (identity-explorer, explore-identity)
+.reports/

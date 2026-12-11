@@ -34,6 +34,8 @@ This repository is a best-of list built by
 - The monthly `clean-dead-projects` workflow opens a pull request that removes the dead (💀)
   projects, found by `just dead-projects` from the newest `history/<date>_projects.csv`. Dead
   projects that stay on the list are named, with a reason, in `config/keep-dead.yaml`.
+- `.reports/` holds local output that git ignores. `just identity-explorer` writes its data there and
+  the `explore-identity` skill its assessment of new categories and missing projects.
 - A project's `category` and `labels` use the ids declared in `projects.yaml`. Before adding a
   project, search `projects.yaml` for its `name` and `github_id` to avoid duplicates.
 
