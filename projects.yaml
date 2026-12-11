@@ -785,7 +785,7 @@ projects:
     category: authentication
     labels: ["cncf"]
   - name: go-webauthn
-    github-id: go-webauthn/webauthn
+    github_id: go-webauthn/webauthn
     category: authentication
   - name: fido2-net-lib
     github_id: passwordless-lib/fido2-net-lib
@@ -802,7 +802,7 @@ projects:
     github_id: yubico/libfido2
     category: authentication
   - name: oauth2-proxy
-    github-id: oauth2-proxy/oauth2-proxy
+    github_id: oauth2-proxy/oauth2-proxy
     category: authentication
     dockerhub_id: quay.io/oauth2-proxy/oauth2-proxy
   - name: ssi-to-oidc-bridge
@@ -816,14 +816,8 @@ projects:
     description: Digital wallet with eIDAS 2.0 compliancy, ISO 18013-5 mdocs, IETF SD-JWT VC, OID4VC, and W3C VCs.
   - name: procivis-one-core
     labels: ["w3c"]
-    github: procivis/one-core
-    category:  ssi-sdks
-    description: Issue, hold and verify digital identities and credentials on any device with eIDAS 2.0 compliancy, ISO 18013-5 mdocs, IETF SD-JWT VC, OID4VC, and W3C VCs.
-    license: "Apache-2.0"
-  - name: procivis-one-core
-    labels: ["w3c"]
-    github: procivis/one-core
-    category: ssi-agents
+    github_id: procivis/one-core
+    category: ssi-sdks
     description: Issue, hold and verify digital identities and credentials on any device with eIDAS 2.0 compliancy, ISO 18013-5 mdocs, IETF SD-JWT VC, OID4VC, and W3C VCs.
     license: "Apache-2.0"
   - name: authgear

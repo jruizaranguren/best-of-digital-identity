@@ -1,0 +1,7 @@
+# Codex settings for this repository, mirrored with .mcp.json and .claude/settings.json for Claude
+# Code. Codex loads this file only once the project is trusted.
+
+[mcp_servers.github]
+url = "https://api.githubcopilot.com/mcp/"
+bearer_token_env_var = "GITHUB_PERSONAL_ACCESS_TOKEN"
+http_headers = { "X-MCP-Toolsets" = "repos,issues,pull_requests,actions" }
