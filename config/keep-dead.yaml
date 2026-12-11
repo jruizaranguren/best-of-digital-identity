@@ -14,3 +14,5 @@
   reason: DIF-ratified specification (v1.0), finished rather than abandoned.
 - name: presentation-exchange
   reason: DIF-ratified specification (v2), still referenced by OID4VP deployments.
+- name: solid-project
+  reason: Archived directory of the Solid project, still its entry point with about 8K stars.

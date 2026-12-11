@@ -421,6 +421,10 @@ projects:
   - name: lemur
     github_id: netflix/lemur
     category: pki
+  - name: solid-project
+    github_id: solid/solid
+    category: specs
+    labels: ["solid"]
   - name: solid-specification
     github_id: solid/specification
     category: specs
