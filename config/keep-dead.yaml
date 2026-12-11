@@ -1,0 +1,16 @@
+# Dead (💀) projects that stay on the list. scripts/dead_projects.py never proposes them for removal.
+# Each entry names a project in projects.yaml and gives the reason to keep it.
+- name: passport
+  reason: Finished, not abandoned. Still the standard Node.js authentication middleware, with about 46M monthly downloads and 1.3M dependents.
+- name: face-api-js
+  reason: Still about 557K monthly npm downloads and still gaining stars.
+- name: facenet
+  reason: Reference implementation of the FaceNet paper, still gaining stars.
+- name: deepfacelive
+  reason: The standard real-time deepfake tool for testing liveness and injection-attack detection. It gained the most stars and forks of the dead projects in 2026.
+- name: deepfacelab
+  reason: A reference deepfake tool for testing biometric presentation-attack detection, still gaining stars and forks.
+- name: sidetree
+  reason: DIF-ratified specification (v1.0), finished rather than abandoned.
+- name: presentation-exchange
+  reason: DIF-ratified specification (v2), still referenced by OID4VP deployments.
