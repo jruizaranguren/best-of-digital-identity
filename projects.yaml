@@ -262,10 +262,6 @@ projects:
     github_id: athenz/athenz
     category: pki
     labels: ["linux-foundation"]
-  - name: crypto
-    category: pki
-    description: "Library providing privacy enhancing cryptographic primitives, ZKPs, BBS+ and BBS# signatures"
-    github_id: docknetwork/crypto
   - name: cfssl
     github_id: cloudfare/cfssl
     category: pki
@@ -292,10 +288,6 @@ projects:
     github_id: walt-id/waltid-walletkit
     category: ssi-sdks
     dockerhub_id: waltid/walletkit
-  - name: waltid-web-wallet
-    github_id: walt-id/waltid-web-wallet
-    category: ssi-agents
-    dockerhub_id: waltid/ssikit-web-wallet
   - name: waltid-identity
     github_id: walt-id/waltid-identity
     category: ssi-sdks
@@ -307,9 +299,6 @@ projects:
   - name: cf-identity-wallet
     github_id: cardano-foundation/cf-identity-wallet
     category: ssi-agents
-  - name: verity-sdk
-    github_id: evernym/verity-sdk
-    category: ssi-sdks
   - name: sphereon-ssi
     github_id: sphereon-opensource/ssi-sdk
     category: ssi-sdks
@@ -319,12 +308,6 @@ projects:
   - name: sphereon-ssi-mobile-wallet
     github_id: sphereon-opensource/ssi-mobile-wallet
     category: ssi-agents
-  - name: sphereon-pex
-    github_id: sphereon-opensource/pex
-    category: ssi-sdks
-  - name: sphereon-siop-oid4vp
-    github_id: sphereon-opensource/siop-oid4vp
-    category: ssi-sdks
   - name: polaris-oid4vp
     github_id: EgorKhaklin/polaris-id
     pypi_id: polaris-oid4vp
@@ -333,22 +316,10 @@ projects:
   - name: veramo
     github_id: decentralized-identity/veramo
     category: ssi-sdks
-  - name: spruceid-didkit
-    github_id: spruceid/didkit
-    description: A cross-platform toolkit for decentralized identity
-    homepage: https://www.spruceid.dev/didkit/didkit
-    dockerhub_id: ghcr.io/spruceid/didkit-http
-    category: ssi-sdks
   - name: spruceid-ssi
     github_id: spruceid/ssi
     description: Core library for decentralized identity
     category: ssi-sdks
-  - name: kepler
-    github_id: spruceid/kepler
-    category: ssi-sdks
-  - name: credible
-    github_id: spruceid/wallet
-    category: ssi-agents
   - name: trinsic-sdk
     github_id: trinsic-id/sdk
     category: ssi-sdks
@@ -361,10 +332,6 @@ projects:
   - name: talao-altme
     github_id: talaodao/altme
     category: ssi-agents
-  - name: indy-node
-    github_id: hyperledger/indy-node
-    category: ssi-sdks
-    labels: ["hyperledger"]
   - name: aries-rfcs
     github_id: hyperledger/aries-rfcs
     category: specs
@@ -376,10 +343,6 @@ projects:
   - name: aries-mobile-agent-react-native
     github_id: hyperledger/aries-mobile-agent-react-native
     category: ssi-agents
-    labels: ["hyperledger"]
-  - name: aries-framework-go
-    github_id: hyperledger/aries-framework-go
-    category: ssi-sdks
     labels: ["hyperledger"]
   - name: hyperledger-anoncreds-rs
     github_id: hyperledger/anoncreds-rs
@@ -458,10 +421,6 @@ projects:
   - name: lemur
     github_id: netflix/lemur
     category: pki
-  - name: solid-project
-    github_id: solid/solid
-    category: specs
-    labels: ["solid"]
   - name: solid-specification
     github_id: solid/specification
     category: specs
@@ -482,23 +441,8 @@ projects:
     category: authentication
     labels: ["solid"]
     npm_id: inrupt/solid-client-authn-node
-  - name: ion
-    github_id: decentralized-identity/ion
-    category: dids
-  - name: ion-tools
-    github_id: decentralized-identity/ion-tools
-    category: dids
   - name: did-spec-registries
     github_id: w3c/did-spec-registries
-    category: dids
-  - name: did-webs-resolver
-    github_id: hyperledger-labs/did-webs-resolver
-    category: dids
-  - name: did-key.js
-    github_id: transmute-industries/did-key.js
-    category: dids
-  - name: sidetree.js
-    github_id: transmute-industries/sidetree.js
     category: dids
   - name: sidetree
     github_id: decentralized-identity/sidetree
@@ -512,10 +456,6 @@ projects:
     github_id: decentralized-identity/did-jwt
     category: dids
     npm_id: did-jwt
-    labels: ["dif"]
-  - name: did-key.rs
-    github_id: decentralized-identity/did-key.rs
-    category: dids
     labels: ["dif"]
   - name: web-did-resolver
     github_id: decentralized-identity/web-did-resolver
@@ -544,24 +484,6 @@ projects:
     github_id: did-method-plc/did-method-plc
     category: dids
     npm_id: did-resolver
-  - name: dwn-sdk-js
-    github_id: TBD54566975/dwn-sdk-js
-    category: ssi-agents
-    labels: ["web5"]
-    npm_id: tbd54566975/dwn-sdk-js
-  - name: tbd-ssi-sdk
-    github_id: tbd54566975/ssi-sdk
-    category: ssi-sdks
-    labels: ["web5"]
-  - name: tbd-ssi-service
-    github_id:  tbd54566975/ssi-service
-    category: ssi-agents
-    labels: ["web5"]
-  - name: web5-js
-    github_id: TBD54566975/web5-js
-    category: ssi-sdks
-    labels: ["web5"]
-    npm_id: web5/api
   - name: digitalbazaar-vc
     github_id: digitalbazaar/vc
     category: ssi-sdks
@@ -607,11 +529,6 @@ projects:
     category: specs
     license: "W3C"
     labels: ["w3c"]
-  - name: universal-wallet-interop-spec
-    github_id: w3c-ccg/universal-wallet-interop-spec
-    category: specs
-    license: "W3C"
-    labels: ["w3c"]
   - name: entra-verifiedid-wallet-library-android
     github_id: microsoft/entra-verifiedid-wallet-library-android
     category: ssi-sdks
@@ -646,9 +563,6 @@ projects:
     github_id: boltgolt/howdy
     category: authentication
     apt_id: howdy
-  - name: openbr
-    github_id: biometrics/openbr
-    category: biometrics
   - name: faceswap
     github_id: deepfakes/faceswap
     category: biometrics
@@ -790,10 +704,6 @@ projects:
     github_id: duo-labs/py_webauthn
     category: authentication
     pypi_id: webauthn
-  - name: webauthn-json
-    github_id: github/webauthn-json
-    category: authentication
-    npm_id: github/webauthn-json
   - name: libfido2
     github_id: yubico/libfido2
     category: authentication
