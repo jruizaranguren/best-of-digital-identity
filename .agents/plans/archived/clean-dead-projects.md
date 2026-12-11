@@ -4,6 +4,7 @@
 | --- | --- |
 | Issue | [#215 Clean dead projects](https://github.com/jruizaranguren/best-of-digital-identity/issues/215) |
 | Opened | 2026-12-11 |
+| Closed | 2026-12-11, done |
 
 ## Goal
 
