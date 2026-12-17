@@ -2,19 +2,24 @@
 
 _Projects that have a higher project-quality score compared to the last update. There might be a variety of reasons, such as increased downloads or code activity._
 
-- <b><a href="https://github.com/keycloak/keycloak">keycloak</a></b> (🥇39 ·  ⭐ 38K · 📈) - Open Source Identity and Access Management For Modern.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.cncf.io/"><code>cncf</code></a>
-- <b><a href="https://github.com/duo-labs/py_webauthn">py_webauthn</a></b> (🥈27 ·  ⭐ 1.1K · 📈) - Pythonic WebAuthn. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
-- <b><a href="https://github.com/decentralized-identity/universal-resolver">universal-resolver</a></b> (🥈25 ·  ⭐ 640 · 📈) - Universal Resolver implementation and drivers. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/walt-id/waltid-identity">waltid-identity</a></b> (🥇25 ·  ⭐ 330 · 📈) - Community Stack: the free, open-source (Apache 2.0).. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/spiffe/spiffe">spiffe</a></b> (🥉18 ·  ⭐ 1.9K · 📈) - The SPIFFE Project. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.cncf.io/"><code>cncf</code></a> <a href="https://www.linuxfoundation.org/"><code>linux-foundation</code></a>
+- <b><a href="https://github.com/authlib/authlib">authlib</a></b> (🥇42 ·  ⭐ 5.5K · 📈) - The ultimate Python library in building OAuth, OpenID Connect.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
+- <b><a href="https://github.com/apache/casbin">casbin</a></b> (🥈35 ·  ⭐ 21K · 📈) - Apache Casbin: an authorization library that supports access.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/oauth2-proxy/oauth2-proxy">oauth2-proxy</a></b> (🥈32 ·  ⭐ 15K · 📈) - A reverse proxy that provides authentication with Google,.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/go-webauthn/webauthn">go-webauthn</a></b> (🥉26 ·  ⭐ 1.4K · 📈) - FIDO2 Conformant WebAuthn and Passkey backend library for.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
+- <b><a href="https://github.com/procivis/one-core">procivis-one-core</a></b> (🥉18 ·  ⭐ 160 · 📈) - Issue, hold and verify digital identities and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.w3.org/"><code>w3c</code></a>
 
 ## 📉 Trending Down
 
 _Projects that have a lower project-quality score compared to the last update. There might be a variety of reasons such as decreased downloads or code activity._
 
-- <b><a href="https://github.com/hashicorp/vault">vault</a></b> (🥇37 ·  ⭐ 37K · 📉) - A tool for secrets management, encryption as a.. <code><a href="https://tldrlegal.com/search?q=Business%20Source%20License%201.1">❗️Business Source License 1.1</a></code> <a href="https://www.hashicorp.com/"><code>hashicorp</code></a>
-- <b><a href="https://github.com/deepinsight/insightface">insightface</a></b> (🥈34 ·  ⭐ 30K · 📉) - State-of-the-art 2D and 3D Face Analysis Project. <code>❗Unlicensed</code>
-- <b><a href="https://github.com/apache/casbin">casbin</a></b> (🥈34 ·  ⭐ 21K · 📉) - Apache Casbin: an authorization library that supports access.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/teamhanko/hanko">hanko</a></b> (🥉28 ·  ⭐ 9.1K · 📉) - Modern authentication, on your terms. Open source alternative to.. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code>
-- <b><a href="https://github.com/Mibuw/miSWIYUverifier">miSWIYUverifier</a></b> (🥉6 · 🐣) - C#/.NET verifier for the Swiss E-ID (swiyu) Beta-ID using OpenID4VP.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/authelia/authelia">authelia</a></b> (🥈34 ·  ⭐ 30K · 📉) - The Single Sign-On Multi-Factor portal for web apps. OpenID.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/freeipa/freeipa">freeipa</a></b> (🥉24 ·  ⭐ 1.5K · 📉) - Mirror of FreeIPA, an integrated security information.. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code>
+- <b><a href="https://github.com/openstack/keystone">keystone</a></b> (🥉23 ·  ⭐ 720 · 📉) - OpenStack Identity (Keystone). Mirror of code maintained at.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.openstack.org/"><code>openstack</code></a>
+- <b><a href="https://github.com/w3c/vc-data-model">vc-data-model</a></b> (🥈17 ·  ⭐ 380 · 📉) - W3C Verifiable Credentials v2.0 Specification. <code><a href="https://tldrlegal.com/search?q=W3C">❗️W3C</a></code> <a href="https://www.w3.org/"><code>w3c</code></a>
+
+## ➕ Added Projects
+
+_Projects that were recently added to this best-of list._
+
+- <b><a href="https://github.com/FoxIO-LLC/ja4">ja4</a></b> (🥉22 ·  ⭐ 2.2K · ➕) - JA4+ is a suite of network fingerprinting standards. <code>❗Unlicensed</code>
 
