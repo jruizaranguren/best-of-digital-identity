@@ -65,9 +65,9 @@ If you like to add or update projects, feel free to open an [issue](https://gith
 
 _Identity providers (IdPs) and Identity and Access Management (IAMs) solutions_
 
-<details><summary><b><a href="https://github.com/keycloak/keycloak">keycloak</a></b> (🥇39 ·  ⭐ 38K) - Open Source Identity and Access Management For Modern.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.cncf.io/"><code>cncf</code></a></summary>
+<details><summary><b><a href="https://github.com/keycloak/keycloak">keycloak</a></b> (🥇38 ·  ⭐ 39K · 📉) - Open Source Identity and Access Management For Modern.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.cncf.io/"><code>cncf</code></a></summary>
 
-- [GitHub](https://github.com/keycloak/keycloak) (👨‍💻 2K · 🔀 9.2K · 📥 1.5M · 📋 22K - 14% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/keycloak/keycloak) (👨‍💻 2K · 🔀 9.2K · 📥 1.6M · 📋 22K - 14% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/keycloak/keycloak
@@ -77,53 +77,53 @@ _Identity providers (IdPs) and Identity and Access Management (IAMs) solutions_
 	docker pull quay.io/keycloak/keycloak
 	```
 </details>
+<details><summary><b><a href="https://github.com/authelia/authelia">authelia</a></b> (🥇35 ·  ⭐ 30K · 📈) - The Single Sign-On Multi-Factor portal for web apps. OpenID.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+
+- [GitHub](https://github.com/authelia/authelia) (👨‍💻 320 · 🔀 1.6K · 📥 210K · 📋 1.5K - 2% open · ⏱️ 24.12.2026):
+
+	```
+	git clone https://github.com/authelia/authelia
+	```
+</details>
 <details><summary><b><a href="https://github.com/casdoor/casdoor">casdoor</a></b> (🥇35 ·  ⭐ 15K) - An open-source Agent-first Identity and Access Management (IAM) /LLM.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/casdoor/casdoor) (👨‍💻 330 · 🔀 1.9K · 📥 23K · 📦 12 · 📋 2.7K - 3% open · ⏱️ 14.12.2026):
+- [GitHub](https://github.com/casdoor/casdoor) (👨‍💻 340 · 🔀 1.9K · 📥 25K · 📦 12 · 📋 2.7K - 2% open · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/casdoor/casdoor
 	```
-- [Docker Hub](https://hub.docker.com/r/casbin/casdoor) (📥 2.1M · ⭐ 23 · ⏱️ 12.12.2026):
+- [Docker Hub](https://hub.docker.com/r/casbin/casdoor) (📥 2.2M · ⭐ 23 · ⏱️ 19.12.2026):
 	```
 	docker pull casbin/casdoor
 	```
 </details>
 <details><summary><b><a href="https://github.com/apereo/cas">cas</a></b> (🥇35 ·  ⭐ 12K) - Apereo CAS - Identity & Single Sign On for all earthlings and beyond. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/apereo/cas) (👨‍💻 390 · 🔀 3.9K · 📥 6.7K · 📦 24 · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/apereo/cas) (👨‍💻 390 · 🔀 3.9K · 📥 6.8K · 📦 24 · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/apereo/cas
 	```
-- [Docker Hub](https://hub.docker.com/r/apereo/cas) (📥 2M · ⭐ 130 · ⏱️ 17.12.2026):
+- [Docker Hub](https://hub.docker.com/r/apereo/cas) (📥 2M · ⭐ 130 · ⏱️ 24.12.2026):
 	```
 	docker pull apereo/cas
 	```
 </details>
-<details><summary><b><a href="https://github.com/authelia/authelia">authelia</a></b> (🥈34 ·  ⭐ 30K · 📉) - The Single Sign-On Multi-Factor portal for web apps. OpenID.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
-
-- [GitHub](https://github.com/authelia/authelia) (👨‍💻 320 · 🔀 1.6K · 📥 190K · 📋 1.5K - 2% open · ⏱️ 17.12.2026):
-
-	```
-	git clone https://github.com/authelia/authelia
-	```
-</details>
 <details><summary><b><a href="https://github.com/logto-io/logto">logto</a></b> (🥈34 ·  ⭐ 15K) - Authentication and authorization infrastructure for SaaS and AI apps,.. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code></summary>
 
-- [GitHub](https://github.com/logto-io/logto) (👨‍💻 140 · 🔀 1.2K · 📥 13K · 📦 21 · 📋 940 - 6% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/logto-io/logto) (👨‍💻 140 · 🔀 1.2K · 📥 13K · 📦 21 · 📋 940 - 7% open · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/logto-io/logto
 	```
-- [Docker Hub](https://hub.docker.com/r/svhd/logto) (📥 1M · ⭐ 8 · ⏱️ 17.12.2026):
+- [Docker Hub](https://hub.docker.com/r/svhd/logto) (📥 1M · ⭐ 8 · ⏱️ 24.12.2026):
 	```
 	docker pull svhd/logto
 	```
 </details>
 <details><summary><b><a href="https://github.com/ory/kratos">ory-kratos</a></b> (🥈33 ·  ⭐ 14K) - Headless cloud-native authentication and identity management.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.ory.sh/"><code>ory</code></a></summary>
 
-- [GitHub](https://github.com/ory/kratos) (👨‍💻 250 · 🔀 1.2K · 📥 140K · 📦 57 · 📋 1.5K - 10% open · ⏱️ 29.07.2026):
+- [GitHub](https://github.com/ory/kratos) (👨‍💻 250 · 🔀 1.2K · 📥 150K · 📦 57 · 📋 1.5K - 10% open · ⏱️ 29.07.2026):
 
 	```
 	git clone https://github.com/ory/kratos
@@ -135,27 +135,27 @@ _Identity providers (IdPs) and Identity and Access Management (IAMs) solutions_
 </details>
 <details><summary><b><a href="https://github.com/goauthentik/authentik">authentik</a></b> (🥈32 ·  ⭐ 27K) - The authentication glue you need. <code><a href="https://github.com/goauthentik/authentik/blob/13591fc72cd2f07bdd1c17f66e4f4f0a6608d8eb/authentik/enterprise/LICENSE">❗️Custom</a></code></summary>
 
-- [GitHub](https://github.com/goauthentik/authentik) (👨‍💻 680 · 🔀 2.2K · 📥 32K · 📋 5K - 11% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/goauthentik/authentik) (👨‍💻 680 · 🔀 2.2K · 📥 35K · 📋 5K - 11% open · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/goauthentik/authentik
 	```
 </details>
-<details><summary><b><a href="https://github.com/kanidm/kanidm">kanidm</a></b> (🥉31 ·  ⭐ 5.7K) - Kanidm: A simple, secure, and fast identity management platform. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code></summary>
+<details><summary><b><a href="https://github.com/kanidm/kanidm">kanidm</a></b> (🥈32 ·  ⭐ 5.7K · 📈) - Kanidm: A simple, secure, and fast identity management platform. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code></summary>
 
-- [GitHub](https://github.com/kanidm/kanidm) (👨‍💻 170 · 🔀 380 · 📥 620 · 📦 42 · 📋 1.4K - 20% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/kanidm/kanidm) (👨‍💻 170 · 🔀 380 · 📥 640 · 📦 42 · 📋 1.4K - 20% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/kanidm/kanidm
 	```
-- [Docker Hub](https://hub.docker.com/r/kanidm/server) (📥 1.4M · ⭐ 6 · ⏱️ 17.12.2026):
+- [Docker Hub](https://hub.docker.com/r/kanidm/server) (📥 1.5M · ⭐ 6 · ⏱️ 19.12.2026):
 	```
 	docker pull kanidm/server
 	```
 </details>
 <details><summary><b><a href="https://github.com/wso2/product-is">wso2-identity-server</a></b> (🥉31 ·  ⭐ 940) - Welcome to the WSO2 Identity Server source code! For.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/wso2/product-is) (👨‍💻 760 · 🔀 1.1K · 📥 33K · 📋 19K - 8% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/wso2/product-is) (👨‍💻 760 · 🔀 1.1K · 📥 34K · 📋 19K - 8% open · ⏱️ 22.12.2026):
 
 	```
 	git clone https://github.com/wso2/product-is
@@ -167,7 +167,7 @@ _Identity providers (IdPs) and Identity and Access Management (IAMs) solutions_
 </details>
 <details><summary><b><a href="https://github.com/zitadel/zitadel">zitadel</a></b> (🥉30 ·  ⭐ 16K) - ZITADEL - Identity infrastructure, simplified foryou. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code></summary>
 
-- [GitHub](https://github.com/zitadel/zitadel) (👨‍💻 270 · 🔀 1.5K · 📥 72K · 📦 1 · 📋 4K - 23% open · ⏱️ 16.12.2026):
+- [GitHub](https://github.com/zitadel/zitadel) (👨‍💻 270 · 🔀 1.5K · 📥 78K · 📦 1 · 📋 4K - 18% open · ⏱️ 22.12.2026):
 
 	```
 	git clone https://github.com/zitadel/zitadel
@@ -177,25 +177,37 @@ _Identity providers (IdPs) and Identity and Access Management (IAMs) solutions_
 	docker pull ghcr.io/zitadel/zitadel
 	```
 </details>
-<details><summary><b><a href="https://github.com/teamhanko/hanko">hanko</a></b> (🥉29 ·  ⭐ 9.1K) - Modern authentication, on your terms. Open source alternative to.. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code></summary>
-
-- [GitHub](https://github.com/teamhanko/hanko) (👨‍💻 70 · 🔀 1.1K · 📥 3.5K · 📦 340 · 📋 440 - 8% open · ⏱️ 17.12.2026):
-
-	```
-	git clone https://github.com/teamhanko/hanko
-	```
-</details>
 <details><summary><b><a href="https://github.com/JanssenProject/jans">jansen</a></b> (🥉29 ·  ⭐ 660) - The Janssen Project is a home for open source IAM components,.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.linuxfoundation.org/"><code>linux-foundation</code></a></summary>
 
-- [GitHub](https://github.com/JanssenProject/jans) (👨‍💻 150 · 🔀 180 · 📥 9.3K · 📋 6.5K - 4% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/JanssenProject/jans) (👨‍💻 150 · 🔀 180 · 📥 11K · 📋 6.6K - 4% open · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/janssenproject/jans
 	```
 </details>
+<details><summary><b><a href="https://github.com/teamhanko/hanko">hanko</a></b> (🥉28 ·  ⭐ 9.1K · 📉) - Modern authentication, on your terms. Open source alternative to.. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code></summary>
+
+- [GitHub](https://github.com/teamhanko/hanko) (👨‍💻 70 · 🔀 1.1K · 📥 3.8K · 📦 340 · 📋 450 - 8% open · ⏱️ 17.12.2026):
+
+	```
+	git clone https://github.com/teamhanko/hanko
+	```
+</details>
+<details><summary><b><a href="https://github.com/dromara/MaxKey">maxkey</a></b> (🥉26 ·  ⭐ 2K) - Dromara MaxKey SSO ,Leading-Edge IAM-IDaas(Identity and Access.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+
+- [GitHub](https://github.com/dromara/MaxKey) (👨‍💻 68 · 🔀 430 · 📋 150 - 1% open · ⏱️ 21.12.2026):
+
+	```
+	git clone https://github.com/dromara/MaxKey
+	```
+- [Docker Hub](https://hub.docker.com/r/maxkeytop/maxkey) (📥 65K · ⭐ 5 · ⏱️ 19.10.2026):
+	```
+	docker pull maxkeytop/maxkey
+	```
+</details>
 <details><summary><b><a href="https://github.com/supertokens/supertokens-core">supertokens</a></b> (🥉25 ·  ⭐ 15K) - Open source alternative to Auth0 / Firebase Auth / AWS Cognito. <code><a href="https://github.com/supertokens/supertokens-core/blob/4a134fff6e96c46546fd11d66592d75c9fcef614/ee/LICENSE.md">❗️Custom</a></code></summary>
 
-- [GitHub](https://github.com/supertokens/supertokens-core) (👨‍💻 51 · 🔀 720 · 📋 620 - 24% open · ⏱️ 11.12.2026):
+- [GitHub](https://github.com/supertokens/supertokens-core) (👨‍💻 51 · 🔀 690 · 📋 620 - 24% open · ⏱️ 18.12.2026):
 
 	```
 	git clone https://github.com/supertokens/supertokens-core
@@ -207,39 +219,27 @@ _Identity providers (IdPs) and Identity and Access Management (IAMs) solutions_
 </details>
 <details><summary><b><a href="https://github.com/authgear/authgear-server">authgear</a></b> (🥉25 ·  ⭐ 2.2K) - Open source Auth0/Keycloak alternative. Passkeys, SSO, MFA,.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/authgear/authgear-server) (👨‍💻 57 · 🔀 140 · 📥 1.1K · 📦 9 · 📋 2.3K - 14% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/authgear/authgear-server) (👨‍💻 57 · 🔀 140 · 📥 1.3K · 📦 9 · 📋 2.3K - 14% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/authgear/authgear-server
 	```
 </details>
-<details><summary><b><a href="https://github.com/dromara/MaxKey">maxkey</a></b> (🥉25 ·  ⭐ 2K) - Dromara MaxKey SSO ,Leading-Edge IAM-IDaas(Identity and Access.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
-
-- [GitHub](https://github.com/dromara/MaxKey) (👨‍💻 66 · 🔀 430 · 📋 150 - 1% open · ⏱️ 17.12.2026):
-
-	```
-	git clone https://github.com/dromara/MaxKey
-	```
-- [Docker Hub](https://hub.docker.com/r/maxkeytop/maxkey) (📥 64K · ⭐ 5 · ⏱️ 19.10.2026):
-	```
-	docker pull maxkeytop/maxkey
-	```
-</details>
-<details><summary><b><a href="https://github.com/freeipa/freeipa">freeipa</a></b> (🥉24 ·  ⭐ 1.5K · 📉) - Mirror of FreeIPA, an integrated security information.. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code></summary>
+<details><summary><b><a href="https://github.com/freeipa/freeipa">freeipa</a></b> (🥉24 ·  ⭐ 1.5K) - Mirror of FreeIPA, an integrated security information management.. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code></summary>
 
 - [GitHub](https://github.com/freeipa/freeipa) (👨‍💻 280 · 🔀 390 · ⏱️ 16.12.2026):
 
 	```
 	git clone https://github.com/freeipa/freeipa
 	```
-- [Docker Hub](https://hub.docker.com/r/freeipa/freeipa-server) (📥 7.7M · ⭐ 180 · ⏱️ 17.12.2026):
+- [Docker Hub](https://hub.docker.com/r/freeipa/freeipa-server) (📥 7.8M · ⭐ 180 · ⏱️ 23.12.2026):
 	```
 	docker pull freeipa/freeipa-server
 	```
 </details>
-<details><summary><b><a href="https://github.com/openstack/keystone">keystone</a></b> (🥉23 ·  ⭐ 720 · 📉) - OpenStack Identity (Keystone). Mirror of code maintained at.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.openstack.org/"><code>openstack</code></a></summary>
+<details><summary><b><a href="https://github.com/openstack/keystone">keystone</a></b> (🥉24 ·  ⭐ 720) - OpenStack Identity (Keystone). Mirror of code maintained at.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.openstack.org/"><code>openstack</code></a></summary>
 
-- [GitHub](https://github.com/openstack/keystone) (👨‍💻 770 · 🔀 680 · 📦 200 · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/openstack/keystone) (👨‍💻 770 · 🔀 680 · 📦 200 · ⏱️ 22.12.2026):
 
 	```
 	git clone https://github.com/openstack/keystone
@@ -247,7 +247,7 @@ _Identity providers (IdPs) and Identity and Access Management (IAMs) solutions_
 </details>
 <details><summary><b><a href="https://github.com/netlify/gotrue">gotrue</a></b> (🥉20 ·  ⭐ 4.5K) - An JWT based API for managing users and issuing JWT tokens. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/netlify/gotrue) (👨‍💻 48 · 🔀 320 · 📦 11 · 📋 150 - 6% open · ⏱️ 23.11.2026):
+- [GitHub](https://github.com/netlify/gotrue) (👨‍💻 49 · 🔀 320 · 📦 11 · 📋 150 - 6% open · ⏱️ 18.12.2026):
 
 	```
 	git clone https://github.com/netlify/gotrue
@@ -273,14 +273,14 @@ _Authentication, Oauth2 authorization, and OIDC tools and projects_
 	pip install oauthlib
 	```
 </details>
-<details><summary><b><a href="https://github.com/authlib/authlib">authlib</a></b> (🥇42 ·  ⭐ 5.5K · 📈) - The ultimate Python library in building OAuth, OpenID Connect.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/authlib/authlib">authlib</a></b> (🥇42 ·  ⭐ 5.5K) - The ultimate Python library in building OAuth, OpenID Connect clients.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/authlib/authlib) (👨‍💻 180 · 🔀 610 · 📦 62K · 📋 600 - 15% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/authlib/authlib) (👨‍💻 180 · 🔀 610 · 📦 62K · 📋 600 - 13% open · ⏱️ 21.12.2026):
 
 	```
 	git clone https://github.com/lepture/authlib
 	```
-- [PyPi](https://pypi.org/project/authlib) (📥 180M / month):
+- [PyPi](https://pypi.org/project/authlib) (📥 190M / month):
 	```
 	pip install authlib
 	```
@@ -299,12 +299,12 @@ _Authentication, Oauth2 authorization, and OIDC tools and projects_
 </details>
 <details><summary><b><a href="https://github.com/panva/node-oidc-provider">node-oidc-provider</a></b> (🥈34 ·  ⭐ 3.9K) - OpenID Certified OAuth 2.0 Authorization Server.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/panva/node-oidc-provider) (👨‍💻 76 · 🔀 770 · 📥 150 · 📦 2.8K · ⏱️ 07.12.2026):
+- [GitHub](https://github.com/panva/node-oidc-provider) (👨‍💻 76 · 🔀 770 · 📥 200 · 📦 2.8K · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/panva/node-oidc-provider
 	```
-- [npm](https://www.npmjs.com/package/oidc-provider) (📥 8.4M / month):
+- [npm](https://www.npmjs.com/package/oidc-provider) (📥 9.3M / month):
 	```
 	npm install oidc-provider
 	```
@@ -316,14 +316,14 @@ _Authentication, Oauth2 authorization, and OIDC tools and projects_
 	```
 	git clone https://github.com/IdentityPython/pysaml2
 	```
-- [PyPi](https://pypi.org/project/pysaml2) (📥 3.3M / month):
+- [PyPi](https://pypi.org/project/pysaml2) (📥 3.4M / month):
 	```
 	pip install pysaml2
 	```
 </details>
-<details><summary><b><a href="https://github.com/oauth2-proxy/oauth2-proxy">oauth2-proxy</a></b> (🥈32 ·  ⭐ 15K · 📈) - A reverse proxy that provides authentication with Google,.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/oauth2-proxy/oauth2-proxy">oauth2-proxy</a></b> (🥈32 ·  ⭐ 16K) - A reverse proxy that provides authentication with Google, Azure,.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/oauth2-proxy/oauth2-proxy) (👨‍💻 480 · 🔀 2.2K · 📥 4.6M · 📦 9 · 📋 2K - 8% open · ⏱️ 01.12.2026):
+- [GitHub](https://github.com/oauth2-proxy/oauth2-proxy) (👨‍💻 480 · 🔀 2.2K · 📥 4.7M · 📦 9 · 📋 2K - 8% open · ⏱️ 01.12.2026):
 
 	```
 	git clone https://github.com/oauth2-proxy/oauth2-proxy
@@ -333,21 +333,9 @@ _Authentication, Oauth2 authorization, and OIDC tools and projects_
 	docker pull quay.io/oauth2-proxy/oauth2-proxy
 	```
 </details>
-<details><summary><b><a href="https://github.com/ory/hydra">ory-hydra</a></b> (🥈31 ·  ⭐ 18K) - Internet-scale OpenID Certified OpenID Connect and OAuth2.1.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.ory.sh/"><code>ory</code></a></summary>
+<details><summary><b><a href="https://github.com/dexidp/dex">dex</a></b> (🥈32 ·  ⭐ 11K · 📈) - OpenID Connect (OIDC) identity and OAuth 2.0 provider with.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.linuxfoundation.org/"><code>linux-foundation</code></a></summary>
 
-- [GitHub](https://github.com/ory/hydra) (👨‍💻 330 · 🔀 1.6K · 📥 890K · 📋 1.6K - 3% open · ⏱️ 29.07.2026):
-
-	```
-	git clone https://github.com/ory/hydra
-	```
-- [Docker Hub](https://hub.docker.com/r/oryd/hydra) (📥 430M · ⭐ 78 · ⏱️ 20.03.2026):
-	```
-	docker pull oryd/hydra
-	```
-</details>
-<details><summary><b><a href="https://github.com/dexidp/dex">dex</a></b> (🥈31 ·  ⭐ 11K) - OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.linuxfoundation.org/"><code>linux-foundation</code></a></summary>
-
-- [GitHub](https://github.com/dexidp/dex) (👨‍💻 350 · 🔀 1.9K · 📥 370 · 📦 230 · 📋 1.3K - 27% open · ⏱️ 16.12.2026):
+- [GitHub](https://github.com/dexidp/dex) (👨‍💻 370 · 🔀 1.9K · 📥 380 · 📦 230 · 📋 1.3K - 26% open · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/dexidp/dex
@@ -357,9 +345,21 @@ _Authentication, Oauth2 authorization, and OIDC tools and projects_
 	docker pull quay.io/dexidp/dex
 	```
 </details>
+<details><summary><b><a href="https://github.com/ory/hydra">ory-hydra</a></b> (🥈31 ·  ⭐ 18K) - Internet-scale OpenID Certified OpenID Connect and OAuth2.1.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.ory.sh/"><code>ory</code></a></summary>
+
+- [GitHub](https://github.com/ory/hydra) (👨‍💻 330 · 🔀 1.6K · 📥 910K · 📋 1.6K - 2% open · ⏱️ 29.07.2026):
+
+	```
+	git clone https://github.com/ory/hydra
+	```
+- [Docker Hub](https://hub.docker.com/r/oryd/hydra) (📥 430M · ⭐ 78 · ⏱️ 20.03.2026):
+	```
+	docker pull oryd/hydra
+	```
+</details>
 <details><summary><b><a href="https://github.com/doorkeeper-gem/doorkeeper">doorkeeper</a></b> (🥈31 ·  ⭐ 5.5K) - Doorkeeper is an OAuth 2 provider for Ruby on Rails / Grape. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/doorkeeper-gem/doorkeeper) (👨‍💻 350 · 🔀 1K · 📦 12K · 📋 930 - 1% open · ⏱️ 15.12.2026):
+- [GitHub](https://github.com/doorkeeper-gem/doorkeeper) (👨‍💻 350 · 🔀 1K · 📦 12K · 📋 930 - 1% open · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/doorkeeper-gem/doorkeeper
@@ -375,27 +375,27 @@ _Authentication, Oauth2 authorization, and OIDC tools and projects_
 </details>
 <details><summary><b><a href="https://github.com/duo-labs/py_webauthn">py_webauthn</a></b> (🥈28 ·  ⭐ 1.1K) - Pythonic WebAuthn. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/duo-labs/py_webauthn) (👨‍💻 45 · 🔀 200 · 📋 120 - 4% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/duo-labs/py_webauthn) (👨‍💻 45 · 🔀 210 · 📋 120 - 4% open · ⏱️ 18.12.2026):
 
 	```
 	git clone https://github.com/duo-labs/py_webauthn
 	```
-- [PyPi](https://pypi.org/project/webauthn) (📥 15M / month):
+- [PyPi](https://pypi.org/project/webauthn) (📥 17M / month):
 	```
 	pip install webauthn
 	```
 </details>
 <details><summary><b><a href="https://github.com/passwordless-lib/fido2-net-lib">fido2-net-lib</a></b> (🥉26 ·  ⭐ 1.5K) - Passkeys, FIDO2 and WebAuthn .NET library. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/passwordless-lib/fido2-net-lib) (👨‍💻 54 · 🔀 200 · 📦 550 · 📋 290 - 2% open · ⏱️ 11.11.2026):
+- [GitHub](https://github.com/passwordless-lib/fido2-net-lib) (👨‍💻 54 · 🔀 200 · 📦 560 · 📋 290 - 2% open · ⏱️ 11.11.2026):
 
 	```
 	git clone https://github.com/passwordless-lib/fido2-net-lib
 	```
 </details>
-<details><summary><b><a href="https://github.com/go-webauthn/webauthn">go-webauthn</a></b> (🥉26 ·  ⭐ 1.4K · 📈) - FIDO2 Conformant WebAuthn and Passkey backend library for.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/go-webauthn/webauthn">go-webauthn</a></b> (🥉26 ·  ⭐ 1.4K) - FIDO2 Conformant WebAuthn and Passkey backend library for golang. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/go-webauthn/webauthn) (👨‍💻 55 · 🔀 120 · 📦 4.8K · 📋 77 - 9% open · ⏱️ 14.12.2026):
+- [GitHub](https://github.com/go-webauthn/webauthn) (👨‍💻 55 · 🔀 120 · 📦 4.9K · 📋 79 - 11% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/go-webauthn/webauthn
@@ -403,7 +403,7 @@ _Authentication, Oauth2 authorization, and OIDC tools and projects_
 </details>
 <details><summary><b><a href="https://github.com/boltgolt/howdy">howdy</a></b> (🥉25 ·  ⭐ 7.9K) - Windows Hello style facial authentication for Linux. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/boltgolt/howdy) (👨‍💻 83 · 🔀 440 · 📥 38K · 📋 970 - 18% open · ⏱️ 13.12.2026):
+- [GitHub](https://github.com/boltgolt/howdy) (👨‍💻 83 · 🔀 440 · 📥 38K · 📋 970 - 19% open · ⏱️ 13.12.2026):
 
 	```
 	git clone https://github.com/boltgolt/howdy
@@ -423,7 +423,7 @@ _Authentication, Oauth2 authorization, and OIDC tools and projects_
 </details>
 <details><summary><b><a href="https://github.com/google/OpenSK">opensk</a></b> (🥉22 ·  ⭐ 3.5K) - OpenSK is an open-source implementation for security keys.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.cncf.io/"><code>cncf</code></a></summary>
 
-- [GitHub](https://github.com/google/OpenSK) (👨‍💻 35 · 🔀 350 · 📦 3 · 📋 220 - 5% open · ⏱️ 16.12.2026):
+- [GitHub](https://github.com/google/OpenSK) (👨‍💻 35 · 🔀 350 · 📦 3 · 📋 220 - 5% open · ⏱️ 22.12.2026):
 
 	```
 	git clone https://github.com/google/OpenSK
@@ -447,7 +447,7 @@ _Authentication, Oauth2 authorization, and OIDC tools and projects_
 </details>
 <details><summary><b><a href="https://github.com/cedarcode/webauthn-ruby">webauthn-ruby</a></b> (🥉20 ·  ⭐ 780) - WebAuthn ruby server library Make your Ruby/Rails web server.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/cedarcode/webauthn-ruby) (👨‍💻 43 · 🔀 72 · 📋 130 - 4% open · ⏱️ 01.12.2026):
+- [GitHub](https://github.com/cedarcode/webauthn-ruby) (👨‍💻 45 · 🔀 75 · 📋 130 - 4% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/cedarcode/webauthn-ruby
@@ -455,7 +455,7 @@ _Authentication, Oauth2 authorization, and OIDC tools and projects_
 </details>
 <details><summary><b><a href="https://github.com/webauthn4j/webauthn4j">webauthn4j</a></b> (🥉20 ·  ⭐ 600) - A portable Java library for WebAuthn(Passkeys) server side.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/webauthn4j/webauthn4j) (👨‍💻 42 · 🔀 100 · 📋 170 - 2% open · ⏱️ 14.12.2026):
+- [GitHub](https://github.com/webauthn4j/webauthn4j) (👨‍💻 42 · 🔀 100 · 📋 170 - 2% open · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/webauthn4j/webauthn4j
@@ -469,14 +469,14 @@ _Authentication, Oauth2 authorization, and OIDC tools and projects_
 	</dependency>
 	```
 </details>
-<details><summary><b><a href="https://github.com/mkalioby/django-passkeys">django-passkeys</a></b> (🥉19 ·  ⭐ 250 · 💤) - Django Authentication Backend For Passkeys. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/mkalioby/django-passkeys">django-passkeys</a></b> (🥉19 ·  ⭐ 260 · 💤) - Django Authentication Backend For Passkeys. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/mkalioby/django-passkeys) (👨‍💻 6 · 🔀 28 · 📦 27 · 📋 40 - 22% open · ⏱️ 01.05.2026):
 
 	```
 	git clone https://github.com/mkalioby/django-passkeys
 	```
-- [PyPi](https://pypi.org/project/django-passkeys) (📥 37K / month):
+- [PyPi](https://pypi.org/project/django-passkeys) (📥 35K / month):
 	```
 	pip install django-passkeys
 	```
@@ -517,7 +517,7 @@ _Authentication, Oauth2 authorization, and OIDC tools and projects_
 
 - <b><a href="https://github.com/jaredhanson/passport">passport</a></b> (🥈37 ·  ⭐ 24K · 💀) - Simple, unobtrusive authentication for Node.js. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 - <b><a href="https://github.com/inrupt/solid-client-authn-js">solid-client-authn-js</a></b> (🥉24 ·  ⭐ 77) - A client library for authenticating with Solid. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <a href="https://solidproject.org/"><code>solid</code></a>
-- <b><a href="https://github.com/Yubico/libfido2">libfido2</a></b> (🥉17 ·  ⭐ 770) - Provides library functionality for FIDO2, including.. <code>❗Unlicensed</code>
+- <b><a href="https://github.com/Yubico/libfido2">libfido2</a></b> (🥉17 ·  ⭐ 780) - Provides library functionality for FIDO2, including.. <code>❗Unlicensed</code>
 </details>
 <br>
 
@@ -529,19 +529,19 @@ _Authorization and policy managing libraries, tools and projects._
 
 <details><summary><b><a href="https://github.com/open-policy-agent/opa">open-policy-agent</a></b> (🥇42 ·  ⭐ 13K) - Open Policy Agent (OPA) is an open source, general-.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.cncf.io/"><code>cncf</code></a> <a href="https://www.linuxfoundation.org/"><code>linux-foundation</code></a></summary>
 
-- [GitHub](https://github.com/open-policy-agent/opa) (👨‍💻 660 · 🔀 1.8K · 📥 17M · 📦 8.3K · 📋 3.1K - 7% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/open-policy-agent/opa) (👨‍💻 670 · 🔀 1.8K · 📥 17M · 📦 8.4K · 📋 3.1K - 7% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/open-policy-agent/opa
 	```
-- [Docker Hub](https://hub.docker.com/r/openpolicyagent/opa) (📥 630M · ⭐ 48 · ⏱️ 17.12.2026):
+- [Docker Hub](https://hub.docker.com/r/openpolicyagent/opa) (📥 630M · ⭐ 48 · ⏱️ 23.12.2026):
 	```
 	docker pull openpolicyagent/opa
 	```
 </details>
 <details><summary><b><a href="https://github.com/stalniy/casl">casl</a></b> (🥇38 ·  ⭐ 7.1K) - CASL is an isomorphic authorization JavaScript library which restricts what.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/stalniy/casl) (👨‍💻 78 · 🔀 300 · 📦 100K · 📋 520 - 2% open · ⏱️ 16.12.2026):
+- [GitHub](https://github.com/stalniy/casl) (👨‍💻 78 · 🔀 300 · 📦 100K · 📋 520 - 2% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/stalniy/casl
@@ -551,14 +551,14 @@ _Authorization and policy managing libraries, tools and projects._
 	npm install @casl/ability
 	```
 </details>
-<details><summary><b><a href="https://github.com/apache/casbin">casbin</a></b> (🥈35 ·  ⭐ 21K · 📈) - Apache Casbin: an authorization library that supports access.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/apache/casbin">casbin</a></b> (🥈35 ·  ⭐ 21K) - Apache Casbin: an authorization library that supports access control.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/apache/casbin) (👨‍💻 170 · 🔀 1.8K · 📥 410 · 📋 950 - 3% open · ⏱️ 15.12.2026):
+- [GitHub](https://github.com/apache/casbin) (👨‍💻 170 · 🔀 1.8K · 📥 470 · 📋 950 - 3% open · ⏱️ 15.12.2026):
 
 	```
 	git clone https://github.com/casbin/casbin
 	```
-- [PyPi](https://pypi.org/project/casbin) (📥 4.7M / month):
+- [PyPi](https://pypi.org/project/casbin) (📥 4.9M / month):
 	```
 	pip install casbin
 	```
@@ -575,33 +575,33 @@ _Authorization and policy managing libraries, tools and projects._
 	</dependency>
 	```
 </details>
-<details><summary><b><a href="https://github.com/authzed/spicedb">spicedb</a></b> (🥈34 ·  ⭐ 7.3K) - Open Source, Google Zanzibar-inspired database for scalably storing.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/authzed/spicedb">spicedb</a></b> (🥈33 ·  ⭐ 7.3K · 📉) - Open Source, Google Zanzibar-inspired database for scalably.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/authzed/spicedb) (👨‍💻 99 · 🔀 470 · 📥 540K · 📦 200 · 📋 650 - 16% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/authzed/spicedb) (👨‍💻 100 · 🔀 480 · 📥 570K · 📦 200 · 📋 650 - 16% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/authzed/spicedb
 	```
-- [Docker Hub](https://hub.docker.com/r/authzed/spicedb) (📥 15M · ⭐ 7 · ⏱️ 14.12.2026):
+- [Docker Hub](https://hub.docker.com/r/authzed/spicedb) (📥 16M · ⭐ 7 · ⏱️ 14.12.2026):
 	```
 	docker pull authzed/spicedb
 	```
 </details>
-<details><summary><b><a href="https://github.com/permitio/opal">opal</a></b> (🥈30 ·  ⭐ 5.5K) - Policy and data administration, distribution, and real-time updates on.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/permitio/opal">opal</a></b> (🥈30 ·  ⭐ 5.5K) - Open Policy Administration Layer (OPAL) keeps Open Policy Agent and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/permitio/opal) (👨‍💻 80 · 🔀 300 · 📥 4.6K · 📦 48 · 📋 190 - 10% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/permitio/opal) (👨‍💻 80 · 🔀 300 · 📥 5.7K · 📦 49 · 📋 190 - 6% open · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/permitio/opal
 	```
-- [Docker Hub](https://hub.docker.com/r/permitio/opal-server) (📥 710K · ⭐ 1 · ⏱️ 11.12.2026):
+- [Docker Hub](https://hub.docker.com/r/permitio/opal-server) (📥 710K · ⭐ 1 · ⏱️ 23.12.2026):
 	```
 	docker pull permitio/opal-server
 	```
 </details>
-<details><summary><b><a href="https://github.com/ory/keto">keto</a></b> (🥉29 ·  ⭐ 5.4K) - The most scalable and customizable permission server on the market... <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.ory.sh/"><code>ory</code></a></summary>
+<details><summary><b><a href="https://github.com/ory/keto">keto</a></b> (🥈30 ·  ⭐ 5.4K) - The most scalable and customizable permission server on the market... <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.ory.sh/"><code>ory</code></a></summary>
 
-- [GitHub](https://github.com/ory/keto) (👨‍💻 87 · 🔀 400 · 📥 76K · 📦 43 · 📋 350 - 14% open · ⏱️ 29.07.2026):
+- [GitHub](https://github.com/ory/keto) (👨‍💻 87 · 🔀 400 · 📥 79K · 📦 43 · 📋 350 - 14% open · ⏱️ 29.07.2026):
 
 	```
 	git clone https://github.com/ory/keto
@@ -613,7 +613,7 @@ _Authorization and policy managing libraries, tools and projects._
 </details>
 <details><summary><b><a href="https://github.com/cerbos/cerbos">cerbos</a></b> (🥉29 ·  ⭐ 4.7K) - Cerbos is an open-core authorization management platform for.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/cerbos/cerbos) (👨‍💻 35 · 🔀 230 · 📥 510K · 📦 36 · 📋 450 - 13% open · ⏱️ 16.12.2026):
+- [GitHub](https://github.com/cerbos/cerbos) (👨‍💻 35 · 🔀 230 · 📥 550K · 📦 37 · 📋 450 - 13% open · ⏱️ 22.12.2026):
 
 	```
 	git clone https://github.com/cerbos/cerbos
@@ -625,7 +625,7 @@ _Authorization and policy managing libraries, tools and projects._
 </details>
 <details><summary><b><a href="https://github.com/osohq/oso">oso</a></b> (🥉27 ·  ⭐ 3.5K) - Legacy Oso open source library (archived). <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/osohq/oso) (👨‍💻 70 · 🔀 180 · 📥 4.4K · 📦 220 · 📋 220 - 51% open · ⏱️ 22.10.2026):
+- [GitHub](https://github.com/osohq/oso) (👨‍💻 70 · 🔀 180 · 📥 4.7K · 📦 220 · 📋 220 - 51% open · ⏱️ 22.10.2026):
 
 	```
 	git clone https://github.com/osohq/oso
@@ -637,7 +637,7 @@ _Authorization and policy managing libraries, tools and projects._
 </details>
 <details><summary><b><a href="https://github.com/Permify/permify">permify</a></b> (🥉26 ·  ⭐ 6K) - An open-source authorization as a service inspired by Google.. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code></summary>
 
-- [GitHub](https://github.com/Permify/permify) (👨‍💻 83 · 🔀 330 · 📥 26K · 📦 5 · 📋 360 - 15% open · ⏱️ 08.12.2026):
+- [GitHub](https://github.com/Permify/permify) (👨‍💻 83 · 🔀 340 · 📥 27K · 📦 5 · 📋 360 - 15% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/permify/permify
@@ -657,7 +657,7 @@ _Authorization and policy managing libraries, tools and projects._
 </details>
 <details><summary><b><a href="https://github.com/warrant-dev/warrant">warrant</a></b> (🥉17 ·  ⭐ 1.3K · 💤) - Warrant is a highly scalable, centralized authorization service.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/warrant-dev/warrant) (👨‍💻 5 · 🔀 51 · 📥 3.8K · 📦 6 · 📋 38 - 42% open · ⏱️ 05.12.2025):
+- [GitHub](https://github.com/warrant-dev/warrant) (👨‍💻 5 · 🔀 51 · 📥 4.5K · 📦 6 · 📋 38 - 42% open · ⏱️ 05.12.2025):
 
 	```
 	git clone https://github.com/warrant-dev/warrant
@@ -707,7 +707,7 @@ _Tools, libraries and services for cryptographics and PKI management_
 
 <details><summary><b><a href="https://github.com/cert-manager/cert-manager">cert-manager</a></b> (🥇42 ·  ⭐ 14K) - Automatically provision and manage TLS certificates in.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.linuxfoundation.org/"><code>linux-foundation</code></a></summary>
 
-- [GitHub](https://github.com/cert-manager/cert-manager) (👨‍💻 630 · 🔀 2.5K · 📥 170M · 📦 3.2K · 📋 3.9K - 3% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/cert-manager/cert-manager) (👨‍💻 630 · 🔀 2.5K · 📥 170M · 📦 3.2K · 📋 3.9K - 3% open · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/cert-manager/cert-manager
@@ -715,7 +715,7 @@ _Tools, libraries and services for cryptographics and PKI management_
 </details>
 <details><summary><b><a href="https://github.com/hashicorp/vault">vault</a></b> (🥇37 ·  ⭐ 37K) - A tool for secrets management, encryption as a.. <code><a href="https://tldrlegal.com/search?q=Business%20Source%20License%201.1">❗️Business Source License 1.1</a></code> <a href="https://www.hashicorp.com/"><code>hashicorp</code></a></summary>
 
-- [GitHub](https://github.com/hashicorp/vault) (👨‍💻 1.6K · 🔀 4.7K · 📦 16K · 📋 6.7K - 18% open · ⏱️ 04.12.2026):
+- [GitHub](https://github.com/hashicorp/vault) (👨‍💻 1.6K · 🔀 4.8K · 📦 16K · 📋 6.7K - 18% open · ⏱️ 21.12.2026):
 
 	```
 	git clone https://github.com/hashicorp/vault
@@ -723,19 +723,19 @@ _Tools, libraries and services for cryptographics and PKI management_
 </details>
 <details><summary><b><a href="https://github.com/Yubico/yubikey-manager">yubikey-manager</a></b> (🥈32 ·  ⭐ 1.2K) - Python library and command line tool for configuring any.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/Yubico/yubikey-manager) (👨‍💻 54 · 🔀 160 · 📥 77K · 📦 260 · 📋 380 - 13% open · ⏱️ 09.12.2026):
+- [GitHub](https://github.com/Yubico/yubikey-manager) (👨‍💻 54 · 🔀 160 · 📥 78K · 📦 260 · 📋 380 - 13% open · ⏱️ 09.12.2026):
 
 	```
 	git clone https://github.com/Yubico/yubikey-manager
 	```
-- [PyPi](https://pypi.org/project/yubikey-manager) (📥 75K / month):
+- [PyPi](https://pypi.org/project/yubikey-manager) (📥 81K / month):
 	```
 	pip install yubikey-manager
 	```
 </details>
 <details><summary><b><a href="https://github.com/letsencrypt/boulder">boulder</a></b> (🥈30 ·  ⭐ 5.8K) - An ACME-based certificate authority, written in Go. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code> <a href="https://www.linuxfoundation.org/"><code>linux-foundation</code></a></summary>
 
-- [GitHub](https://github.com/letsencrypt/boulder) (👨‍💻 150 · 🔀 640 · 📥 37K · 📋 3.5K - 6% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/letsencrypt/boulder) (👨‍💻 150 · 🔀 640 · 📥 38K · 📋 3.5K - 6% open · ⏱️ 18.12.2026):
 
 	```
 	git clone https://github.com/letsencrypt/boulder
@@ -747,7 +747,7 @@ _Tools, libraries and services for cryptographics and PKI management_
 </details>
 <details><summary><b><a href="https://github.com/AthenZ/athenz">athenz</a></b> (🥈27 ·  ⭐ 1K) - Open source platform for X.509 certificate based service.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.linuxfoundation.org/"><code>linux-foundation</code></a></summary>
 
-- [GitHub](https://github.com/AthenZ/athenz) (👨‍💻 120 · 🔀 320 · 📦 400 · 📋 370 - 11% open · ⏱️ 12.12.2026):
+- [GitHub](https://github.com/AthenZ/athenz) (👨‍💻 120 · 🔀 320 · 📦 400 · 📋 370 - 11% open · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/athenz/athenz
@@ -755,7 +755,7 @@ _Tools, libraries and services for cryptographics and PKI management_
 </details>
 <details><summary><b><a href="https://github.com/dogtagpki/pki">dogtagpki</a></b> (🥉23 ·  ⭐ 520) - The Dogtag Certificate System is an enterprise-class Certificate.. <code><a href="http://bit.ly/2KucAZR">❗️GPL-2.0</a></code></summary>
 
-- [GitHub](https://github.com/dogtagpki/pki) (👨‍💻 110 · 🔀 160 · 📥 10K · 📋 3.1K - 1% open · ⏱️ 15.12.2026):
+- [GitHub](https://github.com/dogtagpki/pki) (👨‍💻 110 · 🔀 160 · 📥 11K · 📋 3.1K - 1% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/dogtagpki/pki
@@ -763,7 +763,7 @@ _Tools, libraries and services for cryptographics and PKI management_
 </details>
 <details><summary><b><a href="https://github.com/Netflix/lemur">lemur</a></b> (🥉22 ·  ⭐ 1.8K) - Repository for the Lemur Certificate Manager. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/Netflix/lemur) (👨‍💻 160 · 🔀 320 · 📥 89 · 📋 570 - 19% open · ⏱️ 06.07.2026):
+- [GitHub](https://github.com/Netflix/lemur) (👨‍💻 160 · 🔀 320 · 📥 92 · 📋 570 - 19% open · ⏱️ 06.07.2026):
 
 	```
 	git clone https://github.com/netflix/lemur
@@ -771,7 +771,7 @@ _Tools, libraries and services for cryptographics and PKI management_
 </details>
 <details><summary><b><a href="https://github.com/openstack/barbican">barbican</a></b> (🥉18 ·  ⭐ 250) - Barbican is a ReST API designed for the secure storage,.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.openstack.org/"><code>openstack</code></a></summary>
 
-- [GitHub](https://github.com/openstack/barbican) (👨‍💻 320 · 🔀 78 · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/openstack/barbican) (👨‍💻 320 · 🔀 78 · ⏱️ 21.12.2026):
 
 	```
 	git clone https://github.com/openstack/barbican
@@ -779,7 +779,7 @@ _Tools, libraries and services for cryptographics and PKI management_
 </details>
 <details><summary>Show 1 hidden projects...</summary>
 
-- <b><a href="https://github.com/FoxIO-LLC/ja4">ja4</a></b> (🥉22 ·  ⭐ 2.2K · ➕) - JA4+ is a suite of network fingerprinting standards. <code>❗Unlicensed</code>
+- <b><a href="https://github.com/FoxIO-LLC/ja4">ja4</a></b> (🥉22 ·  ⭐ 2.2K) - JA4+ is a suite of network fingerprinting standards. <code>❗Unlicensed</code>
 </details>
 <br>
 
@@ -791,7 +791,7 @@ _Tools, services and protocols for machine to machine secure digital interaction
 
 <details><summary><b><a href="https://github.com/coredns/coredns">coredns</a></b> (🥇42 ·  ⭐ 15K) - CoreDNS is a DNS server that chains plugins. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.linuxfoundation.org/"><code>linux-foundation</code></a> <a href="https://www.cncf.io/"><code>cncf</code></a></summary>
 
-- [GitHub](https://github.com/coredns/coredns) (👨‍💻 560 · 🔀 2.5K · 📥 6.6M · 📦 15K · 📋 2.6K - 6% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/coredns/coredns) (👨‍💻 560 · 🔀 2.5K · 📥 6.7M · 📦 15K · 📋 2.6K - 6% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/coredns/coredns
@@ -803,7 +803,7 @@ _Tools, services and protocols for machine to machine secure digital interaction
 </details>
 <details><summary><b><a href="https://github.com/spiffe/spire">spire</a></b> (🥈35 ·  ⭐ 2.7K) - The SPIFFE Runtime Environment. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.cncf.io/"><code>cncf</code></a> <a href="https://www.linuxfoundation.org/"><code>linux-foundation</code></a></summary>
 
-- [GitHub](https://github.com/spiffe/spire) (👨‍💻 320 · 🔀 720 · 📥 1.1M · 📦 230 · 📋 1.8K - 5% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/spiffe/spire) (👨‍💻 320 · 🔀 720 · 📥 1.1M · 📦 230 · 📋 1.8K - 5% open · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/spiffe/spire
@@ -815,19 +815,19 @@ _Tools, services and protocols for machine to machine secure digital interaction
 </details>
 <details><summary><b><a href="https://github.com/pomerium/pomerium">pomerium</a></b> (🥈34 ·  ⭐ 5.2K) - Pomerium is an identity and context-aware access proxy. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/pomerium/pomerium) (👨‍💻 110 · 🔀 380 · 📥 73K · 📦 27 · 📋 1.1K - 8% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/pomerium/pomerium) (👨‍💻 110 · 🔀 380 · 📥 76K · 📦 28 · 📋 1.1K - 9% open · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/pomerium/pomerium
 	```
-- [Docker Hub](https://hub.docker.com/r/pomerium/pomerium) (📥 1.6B · ⭐ 14 · ⏱️ 17.12.2026):
+- [Docker Hub](https://hub.docker.com/r/pomerium/pomerium) (📥 1.6B · ⭐ 14 · ⏱️ 18.12.2026):
 	```
 	docker pull pomerium/pomerium
 	```
 </details>
-<details><summary><b><a href="https://github.com/build-trust/ockam">ockam</a></b> (🥈28 ·  ⭐ 4.6K · 💤) - Orchestrate end-to-end encryption, cryptographic identities,.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/build-trust/ockam">ockam</a></b> (🥈28 ·  ⭐ 4.7K · 💤) - Orchestrate end-to-end encryption, cryptographic identities,.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/build-trust/ockam) (👨‍💻 320 · 🔀 550 · 📥 17K · 📦 190 · ⏱️ 04.01.2026):
+- [GitHub](https://github.com/build-trust/ockam) (👨‍💻 320 · 🔀 550 · 📥 18K · 📦 190 · ⏱️ 04.01.2026):
 
 	```
 	git clone https://github.com/build-trust/ockam
@@ -835,7 +835,7 @@ _Tools, services and protocols for machine to machine secure digital interaction
 </details>
 <details><summary><b><a href="https://github.com/ory/oathkeeper">oathkeeper</a></b> (🥈28 ·  ⭐ 3.7K) - A cloud native Identity & Access Proxy / API (IAP) and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.ory.sh/"><code>ory</code></a></summary>
 
-- [GitHub](https://github.com/ory/oathkeeper) (👨‍💻 120 · 🔀 410 · 📥 38K · 📦 17 · 📋 390 - 18% open · ⏱️ 27.07.2026):
+- [GitHub](https://github.com/ory/oathkeeper) (👨‍💻 120 · 🔀 410 · 📥 39K · 📦 17 · 📋 390 - 18% open · ⏱️ 27.07.2026):
 
 	```
 	git clone https://github.com/ory/oathkeeper
@@ -847,7 +847,7 @@ _Tools, services and protocols for machine to machine secure digital interaction
 </details>
 <details><summary><b><a href="https://github.com/cyberark/conjur">conjur</a></b> (🥉23 ·  ⭐ 990) - CyberArk Conjur automatically secures secrets used by privileged users.. <code><a href="https://tldrlegal.com/search?q=LGPL">❗️LGPL</a></code></summary>
 
-- [GitHub](https://github.com/cyberark/conjur) (👨‍💻 120 · 🔀 150 · 📥 4K · 📋 1.1K - 12% open · ⏱️ 14.07.2026):
+- [GitHub](https://github.com/cyberark/conjur) (👨‍💻 120 · 🔀 150 · 📥 4.2K · 📋 1.1K - 12% open · ⏱️ 14.07.2026):
 
 	```
 	git clone https://github.com/cyberark/conjur
@@ -872,14 +872,14 @@ _Tools, services and protocols for machine to machine secure digital interaction
 	```
 	git clone https://github.com/cogolabs/beyond
 	```
-- [Docker Hub](https://hub.docker.com/r/cogolabs/beyond) (📥 18K · ⏱️ 16.03.2021):
+- [Docker Hub](https://hub.docker.com/r/cogolabs/beyond) (📥 19K · ⏱️ 16.03.2021):
 	```
 	docker pull cogolabs/beyond
 	```
 </details>
 <details><summary>Show 1 hidden projects...</summary>
 
-- <b><a href="https://github.com/hashicorp/boundary">boundary</a></b> (🥈28 ·  ⭐ 4.1K) - Boundary enables identity-based access management for.. <code>❗Unlicensed</code> <a href="https://www.hashicorp.com/"><code>hashicorp</code></a>
+- <b><a href="https://github.com/hashicorp/boundary">boundary</a></b> (🥉27 ·  ⭐ 4.1K) - Boundary enables identity-based access management for.. <code>❗Unlicensed</code> <a href="https://www.hashicorp.com/"><code>hashicorp</code></a>
 </details>
 <br>
 
@@ -891,19 +891,19 @@ _Face, voice and other biometrics tools and projects concerning natural person i
 
 <details><summary><b><a href="https://github.com/serengil/deepface">deepface</a></b> (🥇39 ·  ⭐ 24K) - A Lightweight Face Recognition and Facial Attribute Analysis (Age,.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/serengil/deepface) (👨‍💻 110 · 🔀 3.2K · 📦 8.9K · 📋 1.3K - 0% open · ⏱️ 14.12.2026):
+- [GitHub](https://github.com/serengil/deepface) (👨‍💻 110 · 🔀 3.2K · 📦 8.9K · ⏱️ 20.12.2026):
 
 	```
 	git clone https://github.com/serengil/deepface
 	```
-- [PyPi](https://pypi.org/project/deepface) (📥 71K / month):
+- [PyPi](https://pypi.org/project/deepface) (📥 70K / month):
 	```
 	pip install deepface
 	```
 </details>
 <details><summary><b><a href="https://github.com/speechbrain/speechbrain">speechbrain</a></b> (🥇39 ·  ⭐ 12K) - A PyTorch-based Speech Toolkit. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/speechbrain/speechbrain) (👨‍💻 290 · 🔀 1.7K · 📦 4.7K · 📋 1.2K - 10% open · ⏱️ 25.11.2026):
+- [GitHub](https://github.com/speechbrain/speechbrain) (👨‍💻 290 · 🔀 1.8K · 📦 4.7K · 📋 1.2K - 10% open · ⏱️ 25.11.2026):
 
 	```
 	git clone https://github.com/speechbrain/speechbrain
@@ -913,14 +913,14 @@ _Face, voice and other biometrics tools and projects concerning natural person i
 	pip install speechbrain
 	```
 </details>
-<details><summary><b><a href="https://github.com/ageitgey/face_recognition">ageitgey-face-recognition</a></b> (🥈35 ·  ⭐ 57K) - The worlds simplest facial recognition api for Python.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/ageitgey/face_recognition">ageitgey-face-recognition</a></b> (🥈36 ·  ⭐ 57K · 📈) - The worlds simplest facial recognition api for Python.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/ageitgey/face_recognition) (👨‍💻 55 · 🔀 13K · 📥 1.5K · 📦 5.7K · 📋 1.4K - 56% open · ⏱️ 25.06.2026):
+- [GitHub](https://github.com/ageitgey/face_recognition) (👨‍💻 56 · 🔀 13K · 📥 1.5K · 📦 5.7K · 📋 1.4K - 56% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/ageitgey/face_recognition
 	```
-- [PyPi](https://pypi.org/project/face_recognition) (📥 98K / month):
+- [PyPi](https://pypi.org/project/face_recognition) (📥 94K / month):
 	```
 	pip install face_recognition
 	```
@@ -941,7 +941,7 @@ _Face, voice and other biometrics tools and projects concerning natural person i
 	pip install paddlepaddle
 	```
 </details>
-<details><summary><b><a href="https://github.com/openai/whisper">whisper</a></b> (🥉30 ·  ⭐ 110K) - Robust Speech Recognition via Large-Scale Weak Supervision. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/openai/whisper">whisper</a></b> (🥉30 ·  ⭐ 120K) - Robust Speech Recognition via Large-Scale Weak Supervision. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/openai/whisper) (👨‍💻 84 · 🔀 14K · 📦 24 · ⏱️ 31.08.2026):
 
@@ -991,7 +991,7 @@ _Specification documents for protocols, standards, format, data models and digit
 
 <details><summary><b><a href="https://github.com/w3c/webauthn">webauthn</a></b> (🥇22 ·  ⭐ 1.5K) - Web Authentication: An API for accessing Public Key Credentials. <code><a href="https://tldrlegal.com/search?q=W3C">❗️W3C</a></code> <a href="https://www.w3.org/"><code>w3c</code></a></summary>
 
-- [GitHub](https://github.com/w3c/webauthn) (👨‍💻 87 · 🔀 300 · 📋 1.4K - 6% open · ⏱️ 16.12.2026):
+- [GitHub](https://github.com/w3c/webauthn) (👨‍💻 87 · 🔀 300 · 📋 1.4K - 7% open · ⏱️ 21.12.2026):
 
 	```
 	git clone https://github.com/w3c/webauthn
@@ -999,7 +999,7 @@ _Specification documents for protocols, standards, format, data models and digit
 </details>
 <details><summary><b><a href="https://github.com/decentralized-identity/aries-rfcs">aries-rfcs</a></b> (🥇19 ·  ⭐ 340) - Hyperledger Aries is infrastructure for blockchain-rooted,.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.hyperledger.org/"><code>hyperledger</code></a></summary>
 
-- [GitHub](https://github.com/decentralized-identity/aries-rfcs) (👨‍💻 96 · 🔀 210 · 📋 230 - 24% open · ⏱️ 15.12.2026):
+- [GitHub](https://github.com/decentralized-identity/aries-rfcs) (👨‍💻 96 · 🔀 210 · 📋 230 - 24% open · ⏱️ 21.12.2026):
 
 	```
 	git clone https://github.com/hyperledger/aries-rfcs
@@ -1013,7 +1013,7 @@ _Specification documents for protocols, standards, format, data models and digit
 	git clone https://github.com/solid/specification
 	```
 </details>
-<details><summary><b><a href="https://github.com/w3c/vc-data-model">vc-data-model</a></b> (🥈17 ·  ⭐ 380 · 📉) - W3C Verifiable Credentials v2.0 Specification. <code><a href="https://tldrlegal.com/search?q=W3C">❗️W3C</a></code> <a href="https://www.w3.org/"><code>w3c</code></a></summary>
+<details><summary><b><a href="https://github.com/w3c/vc-data-model">vc-data-model</a></b> (🥈17 ·  ⭐ 380) - W3C Verifiable Credentials v2.0 Specification. <code><a href="https://tldrlegal.com/search?q=W3C">❗️W3C</a></code> <a href="https://www.w3.org/"><code>w3c</code></a></summary>
 
 - [GitHub](https://github.com/w3c/vc-data-model) (👨‍💻 83 · 🔀 130 · 📋 760 - 1% open · ⏱️ 13.12.2026):
 
@@ -1039,7 +1039,7 @@ _Specification documents for protocols, standards, format, data models and digit
 </details>
 <details><summary><b><a href="https://github.com/solid/web-access-control-spec">web-access-control</a></b> (🥉12 ·  ⭐ 130) - Web Access Control (WAC). <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <a href="https://solidproject.org/"><code>solid</code></a></summary>
 
-- [GitHub](https://github.com/solid/web-access-control-spec) (👨‍💻 19 · 🔀 28 · 📋 78 - 37% open · ⏱️ 03.06.2026):
+- [GitHub](https://github.com/solid/web-access-control-spec) (👨‍💻 19 · 🔀 28 · 📋 79 - 37% open · ⏱️ 03.06.2026):
 
 	```
 	git clone https://github.com/solid/web-access-control-spec
@@ -1065,14 +1065,14 @@ _Specification documents for protocols, standards, format, data models and digit
 
 _Decentralized Identifiers (DIDs), DID methods and resolver projects_
 
-<details><summary><b><a href="https://github.com/decentralized-identity/did-jwt">did-jwt</a></b> (🥇32 ·  ⭐ 370) - Create and verify DID verifiable JWTs in Javascript. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://identity.foundation/"><code>dif</code></a></summary>
+<details><summary><b><a href="https://github.com/decentralized-identity/did-jwt">did-jwt</a></b> (🥇31 ·  ⭐ 370 · 📉) - Create and verify DID verifiable JWTs in Javascript. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://identity.foundation/"><code>dif</code></a></summary>
 
 - [GitHub](https://github.com/decentralized-identity/did-jwt) (👨‍💻 44 · 🔀 74 · 📦 6.3K · 📋 92 - 5% open · ⏱️ 14.12.2026):
 
 	```
 	git clone https://github.com/decentralized-identity/did-jwt
 	```
-- [npm](https://www.npmjs.com/package/did-jwt) (📥 860K / month):
+- [npm](https://www.npmjs.com/package/did-jwt) (📥 850K / month):
 	```
 	npm install did-jwt
 	```
@@ -1084,26 +1084,26 @@ _Decentralized Identifiers (DIDs), DID methods and resolver projects_
 	```
 	git clone https://github.com/decentralized-identity/ethr-did-resolver
 	```
-- [npm](https://www.npmjs.com/package/ethr-did-resolver) (📥 51K / month):
+- [npm](https://www.npmjs.com/package/ethr-did-resolver) (📥 55K / month):
 	```
 	npm install ethr-did-resolver
 	```
 </details>
 <details><summary><b><a href="https://github.com/decentralized-identity/universal-resolver">universal-resolver</a></b> (🥈25 ·  ⭐ 640) - Universal Resolver implementation and drivers. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/decentralized-identity/universal-resolver) (👨‍💻 140 · 🔀 300 · 📋 130 - 30% open · ⏱️ 04.12.2026):
+- [GitHub](https://github.com/decentralized-identity/universal-resolver) (👨‍💻 140 · 🔀 300 · 📋 130 - 30% open · ⏱️ 22.12.2026):
 
 	```
 	git clone https://github.com/decentralized-identity/universal-resolver
 	```
-- [Docker Hub](https://hub.docker.com/r/universalresolver/uni-resolver-web) (📥 190K · ⏱️ 04.12.2026):
+- [Docker Hub](https://hub.docker.com/r/universalresolver/uni-resolver-web) (📥 190K · ⏱️ 22.12.2026):
 	```
 	docker pull universalresolver/uni-resolver-web
 	```
 </details>
 <details><summary><b><a href="https://github.com/decentralized-identity/web-did-resolver">web-did-resolver</a></b> (🥈25 ·  ⭐ 100) - DID resolver for HTTPS domains. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://identity.foundation/"><code>dif</code></a></summary>
 
-- [GitHub](https://github.com/decentralized-identity/web-did-resolver) (👨‍💻 14 · 🔀 21 · 📦 1.5K · 📋 12 - 8% open · ⏱️ 13.12.2026):
+- [GitHub](https://github.com/decentralized-identity/web-did-resolver) (👨‍💻 14 · 🔀 21 · 📦 1.5K · 📋 12 - 8% open · ⏱️ 22.12.2026):
 
 	```
 	git clone https://github.com/decentralized-identity/web-did-resolver
@@ -1115,7 +1115,7 @@ _Decentralized Identifiers (DIDs), DID methods and resolver projects_
 </details>
 <details><summary><b><a href="https://github.com/decentralized-identity/did-resolver">did-resolver</a></b> (🥉23 ·  ⭐ 240) - Universal did-resolver for javascript environments. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://identity.foundation/"><code>dif</code></a></summary>
 
-- [GitHub](https://github.com/decentralized-identity/did-resolver) (👨‍💻 27 · 🔀 45 · 📦 8.1K · 📋 24 - 16% open · ⏱️ 14.12.2026):
+- [GitHub](https://github.com/decentralized-identity/did-resolver) (👨‍💻 27 · 🔀 44 · 📦 8.1K · 📋 24 - 16% open · ⏱️ 22.12.2026):
 
 	```
 	git clone https://github.com/decentralized-identity/did-resolver
@@ -1137,25 +1137,25 @@ _Decentralized Identifiers (DIDs), DID methods and resolver projects_
 
 _SSI Agents such as Identity Wallets, decentralized nodes and decentralized web applications_
 
-<details><summary><b><a href="https://github.com/nodeSolidServer/node-solid-server">node-solid-server</a></b> (🥇25 ·  ⭐ 1.8K) - Solid server on top of the file-system in NodeJS. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <a href="https://solidproject.org/"><code>solid</code></a></summary>
+<details><summary><b><a href="https://github.com/nodeSolidServer/node-solid-server">node-solid-server</a></b> (🥇27 ·  ⭐ 1.8K · 📈) - Solid server on top of the file-system in NodeJS. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <a href="https://solidproject.org/"><code>solid</code></a></summary>
 
-- [GitHub](https://github.com/nodeSolidServer/node-solid-server) (👨‍💻 94 · 🔀 300 · 📦 3 · 📋 940 - 31% open · ⏱️ 08.08.2026):
+- [GitHub](https://github.com/nodeSolidServer/node-solid-server) (👨‍💻 96 · 🔀 300 · 📦 3 · 📋 940 - 31% open · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/nodesolidserver/node-solid-server
 	```
-- [npm](https://www.npmjs.com/package/solid-server) (📥 3.2K / month):
+- [npm](https://www.npmjs.com/package/solid-server) (📥 4.8K / month):
 	```
 	npm install solid-server
 	```
-- [Docker Hub](https://hub.docker.com/r/nodesolidserver/node-solid-server) (📥 1M · ⭐ 5 · ⏱️ 30.04.2024):
+- [Docker Hub](https://hub.docker.com/r/nodesolidserver/node-solid-server) (📥 1M · ⭐ 5 · ⏱️ 24.12.2026):
 	```
 	docker pull nodesolidserver/node-solid-server
 	```
 </details>
 <details><summary><b><a href="https://github.com/digital-credential-frameworks/bifold-wallet">aries-mobile-agent-react-native</a></b> (🥈23 ·  ⭐ 200) - Bifold is an extensible open-source React Native.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.hyperledger.org/"><code>hyperledger</code></a></summary>
 
-- [GitHub](https://github.com/digital-credential-frameworks/bifold-wallet) (👨‍💻 67 · 🔀 180 · 📦 11 · 📋 320 - 4% open · ⏱️ 03.12.2026):
+- [GitHub](https://github.com/digital-credential-frameworks/bifold-wallet) (👨‍💻 67 · 🔀 180 · 📦 12 · 📋 320 - 4% open · ⏱️ 03.12.2026):
 
 	```
 	git clone https://github.com/hyperledger/aries-mobile-agent-react-native
@@ -1171,7 +1171,7 @@ _SSI Agents such as Identity Wallets, decentralized nodes and decentralized web 
 </details>
 <details><summary><b><a href="https://github.com/procivis/one-wallet">procivis-one-wallet</a></b> (🥉17 ·  ⭐ 150) - Digital wallet with eIDAS 2.0 compliancy, ISO 18013-5.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.w3.org/"><code>w3c</code></a></summary>
 
-- [GitHub](https://github.com/procivis/one-wallet) (🔀 18 · 📥 270 · ⏱️ 10.12.2026):
+- [GitHub](https://github.com/procivis/one-wallet) (🔀 18 · 📥 380 · ⏱️ 10.12.2026):
 
 	```
 	git clone https://github.com/procivis/one-wallet
@@ -1195,7 +1195,7 @@ _SSI Agents such as Identity Wallets, decentralized nodes and decentralized web 
 </details>
 <details><summary>Show 1 hidden projects...</summary>
 
-- <b><a href="https://github.com/TalaoDAO/AltMe">talao-altme</a></b> (🥉17 ·  ⭐ 60) - Talao / Altme wallet : Open source Self Sovereign Identity.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/TalaoDAO/AltMe">talao-altme</a></b> (🥉16 ·  ⭐ 60) - Talao / Altme wallet : Open source Self Sovereign Identity.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
 </details>
 <br>
 
@@ -1207,19 +1207,19 @@ _SDKs, toolkits and libraries for building SSI Agents and services_
 
 <details><summary><b><a href="https://github.com/decentralized-identity/did-jwt-vc">did-jwt-vc</a></b> (🥇28 ·  ⭐ 210) - Create and verify W3C Verifiable Credentials and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://identity.foundation/"><code>dif</code></a></summary>
 
-- [GitHub](https://github.com/decentralized-identity/did-jwt-vc) (👨‍💻 24 · 🔀 47 · 📦 1.4K · 📋 53 - 7% open · ⏱️ 13.12.2026):
+- [GitHub](https://github.com/decentralized-identity/did-jwt-vc) (👨‍💻 24 · 🔀 47 · 📦 1.4K · 📋 53 - 7% open · ⏱️ 22.12.2026):
 
 	```
 	git clone https://github.com/decentralized-identity/did-jwt-vc
 	```
-- [npm](https://www.npmjs.com/package/did-jwt-vc) (📥 200K / month):
+- [npm](https://www.npmjs.com/package/did-jwt-vc) (📥 210K / month):
 	```
 	npm install did-jwt-vc
 	```
 </details>
 <details><summary><b><a href="https://github.com/decentralized-identity/veramo">veramo</a></b> (🥇25 ·  ⭐ 550) - A JavaScript Framework for Verifiable Data. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/decentralized-identity/veramo) (👨‍💻 63 · 🔀 130 · 📦 950 · 📋 470 - 15% open · ⏱️ 11.11.2026):
+- [GitHub](https://github.com/decentralized-identity/veramo) (👨‍💻 63 · 🔀 140 · 📦 950 · 📋 470 - 15% open · ⏱️ 11.11.2026):
 
 	```
 	git clone https://github.com/decentralized-identity/veramo
@@ -1227,15 +1227,15 @@ _SDKs, toolkits and libraries for building SSI Agents and services_
 </details>
 <details><summary><b><a href="https://github.com/digital-credential-frameworks/acapy">aries-python</a></b> (🥇25 ·  ⭐ 500) - ACA-Py is a foundation for building decentralized.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.hyperledger.org/"><code>hyperledger</code></a></summary>
 
-- [GitHub](https://github.com/digital-credential-frameworks/acapy) (👨‍💻 170 · 🔀 500 · 📋 1.5K - 10% open · ⏱️ 16.12.2026):
+- [GitHub](https://github.com/digital-credential-frameworks/acapy) (👨‍💻 170 · 🔀 500 · 📋 1.5K - 10% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/hyperledger/aries-cloudagent-python
 	```
 </details>
-<details><summary><b><a href="https://github.com/walt-id/waltid-identity">waltid-identity</a></b> (🥇25 ·  ⭐ 330) - Community Stack: the free, open-source (Apache 2.0).. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/walt-id/waltid-identity">waltid-identity</a></b> (🥇25 ·  ⭐ 340) - Community Stack: the free, open-source (Apache 2.0).. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/walt-id/waltid-identity) (👨‍💻 57 · 🔀 140 · 📥 200 · 📋 370 - 1% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/walt-id/waltid-identity) (👨‍💻 58 · 🔀 140 · 📥 220 · 📋 370 - 1% open · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/walt-id/waltid-identity
@@ -1247,7 +1247,7 @@ _SDKs, toolkits and libraries for building SSI Agents and services_
 </details>
 <details><summary><b><a href="https://github.com/digital-credential-frameworks/credo-ts">credo-ts</a></b> (🥈24 ·  ⭐ 360) - Typescript framework for building decentralized identity and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://openwallet.foundation/"><code>openwallet-foundation</code></a></summary>
 
-- [GitHub](https://github.com/digital-credential-frameworks/credo-ts) (👨‍💻 100 · 🔀 250 · 📦 1 · 📋 980 - 20% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/digital-credential-frameworks/credo-ts) (👨‍💻 100 · 🔀 250 · 📦 1 · 📋 980 - 20% open · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/openwallet-foundation/credo-ts
@@ -1255,7 +1255,7 @@ _SDKs, toolkits and libraries for building SSI Agents and services_
 </details>
 <details><summary><b><a href="https://github.com/iotaledger/identity">iota-identity</a></b> (🥈22 ·  ⭐ 340) - Implementation of the Decentralized Identity standards such.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/iotaledger/identity) (👨‍💻 44 · 🔀 94 · 📦 170 · 📋 470 - 24% open · ⏱️ 20.08.2026):
+- [GitHub](https://github.com/iotaledger/identity) (👨‍💻 44 · 🔀 94 · 📦 170 · 📋 470 - 25% open · ⏱️ 20.08.2026):
 
 	```
 	git clone https://github.com/iotaledger/identity.rs
@@ -1269,9 +1269,9 @@ _SDKs, toolkits and libraries for building SSI Agents and services_
 	git clone https://github.com/spruceid/ssi
 	```
 </details>
-<details><summary><b><a href="https://github.com/procivis/one-core">procivis-one-core</a></b> (🥉18 ·  ⭐ 160 · 📈) - Issue, hold and verify digital identities and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.w3.org/"><code>w3c</code></a></summary>
+<details><summary><b><a href="https://github.com/procivis/one-core">procivis-one-core</a></b> (🥉18 ·  ⭐ 160) - Issue, hold and verify digital identities and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.w3.org/"><code>w3c</code></a></summary>
 
-- [GitHub](https://github.com/procivis/one-core) (🔀 16 · 📥 100 · 📋 13 - 23% open · ⏱️ 01.12.2026):
+- [GitHub](https://github.com/procivis/one-core) (🔀 16 · 📥 140 · 📋 13 - 23% open · ⏱️ 01.12.2026):
 
 	```
 	git clone https://github.com/procivis/one-core
@@ -1279,7 +1279,7 @@ _SDKs, toolkits and libraries for building SSI Agents and services_
 </details>
 <details><summary><b><a href="https://github.com/walt-id/waltid-ssikit">waltid-ssikit</a></b> (🥉17 ·  ⭐ 110 · 💤) - All-In-One SSI infrastructure toolkit. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/walt-id/waltid-ssikit) (👨‍💻 18 · 🔀 33 · 📥 250 · ⏱️ 13.01.2026):
+- [GitHub](https://github.com/walt-id/waltid-ssikit) (👨‍💻 18 · 🔀 33 · 📥 270 · ⏱️ 13.01.2026):
 
 	```
 	git clone https://github.com/walt-id/waltid-ssikit
@@ -1291,7 +1291,7 @@ _SDKs, toolkits and libraries for building SSI Agents and services_
 </details>
 <details><summary><b><a href="https://github.com/digitalbazaar/vc">digitalbazaar-vc</a></b> (🥉16 ·  ⭐ 220 · 💤) - W3C Verifiable Credentials implementation in JavaScript. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/digitalbazaar/vc) (👨‍💻 16 · 🔀 48 · 📦 680 · 📋 94 - 26% open · ⏱️ 05.02.2026):
+- [GitHub](https://github.com/digitalbazaar/vc) (👨‍💻 16 · 🔀 49 · 📦 680 · 📋 94 - 26% open · ⏱️ 05.02.2026):
 
 	```
 	git clone https://github.com/digitalbazaar/vc
@@ -1300,16 +1300,16 @@ _SDKs, toolkits and libraries for building SSI Agents and services_
 <details><summary>Show 15 hidden projects...</summary>
 
 - <b><a href="https://github.com/anoncreds/anoncreds-rs">hyperledger-anoncreds-rs</a></b> (🥈21 ·  ⭐ 90) - anoncreds-rs. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <a href="https://www.hyperledger.org/"><code>hyperledger</code></a>
-- <b><a href="https://github.com/WebOfTrust/keripy">keripy</a></b> (🥈21 ·  ⭐ 81) - Key Event Receipt Infrastructure - the spec and implementation of the.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/PrivadoID/js-sdk">polygon-js-sdk</a></b> (🥈20 ·  ⭐ 73) - SDK to work with Privado ID. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/EgorKhaklin/polaris-id">polaris-oid4vp</a></b> (🥈19 ·  ⭐ 5) - OpenID4VP 1.0 + HAIP 1.0 verifier for SD-JWT VC in Python;.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/WebOfTrust/keripy">keripy</a></b> (🥈21 ·  ⭐ 82) - Key Event Receipt Infrastructure - the spec and implementation of the.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/PrivadoID/js-sdk">polygon-js-sdk</a></b> (🥈19 ·  ⭐ 73) - SDK to work with Privado ID. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/EgorKhaklin/polaris-id">polaris-oid4vp</a></b> (🥉17 ·  ⭐ 5 · 📉) - OpenID4VP 1.0 + HAIP 1.0 verifier for SD-JWT VC in Python;.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
 - <b><a href="https://github.com/Sphereon-Opensource/OID4VC">sphereon-openid4vci</a></b> (🥉15 ·  ⭐ 93) - OpenID for Verifiable Credentials - modules for.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
 - <b><a href="https://github.com/Sphereon-Opensource/SSI-SDK">sphereon-ssi</a></b> (🥉15 ·  ⭐ 75) - (Legacy) Self Sovereign Identity SDK. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/walt-id/waltid-walletkit">waltid-walletkit</a></b> (🥉15 ·  ⭐ 32 · 💤) - Toolkit for SSI and NFT/SBT wallets. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/walt-id/waltid-walletkit">waltid-walletkit</a></b> (🥉14 ·  ⭐ 32 · 💤) - Toolkit for SSI and NFT/SBT wallets. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
 - <b><a href="https://github.com/IdentityPython/pyMDOC-CBOR">pyMDOC-CBOR</a></b> (🥉14 ·  ⭐ 23) - MDOC CBOR static Verifier and Issuer for EUDI Wallet PID and mDL.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/walt-id/waltid-idpkit">waltid-idpkit</a></b> (🥉12 ·  ⭐ 26 · 💤) - OIDC identity provider for digital identity. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
 - <b><a href="https://github.com/trinsic-id/sdk">trinsic-sdk</a></b> (🥉12 ·  ⭐ 7) - This repository contains the samples for all major languages and.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 - <b><a href="https://github.com/microsoft/entra-verifiedid-wallet-library-android">entra-verifiedid-wallet-library-android</a></b> (🥉11 ·  ⭐ 27) - A library to manage your Decentralized Identities and.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/walt-id/waltid-idpkit">waltid-idpkit</a></b> (🥉11 ·  ⭐ 26 · 💤) - OIDC identity provider for digital identity. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
 - <b><a href="https://github.com/microsoft/entra-verifiedid-wallet-library-ios">entra-verifiedid-wallet-library-ios</a></b> (🥉10 ·  ⭐ 34) - A library to manage your Decentralized Identities and.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 - <b><a href="https://github.com/Mibuw/miEUDIverifier">miEUDIverifier</a></b> (🥉10 ·  ⭐ 1 · 🐣) - C#/.NET verifier for the EUDI Wallet using OpenID4VP and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
 - <b><a href="https://github.com/GAIA-X4PLC-AAD/ssi-to-oidc-bridge">ssi-to-oidc-bridge</a></b> (🥉8 ·  ⭐ 12 · 💤) - TP 1.2 OIDC Provider with VC Support. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
