@@ -750,6 +750,11 @@ projects:
     category: ssi-sdks
     description: C#/.NET verifier for the Swiss E-ID (swiyu) Beta-ID using OpenID4VP and DCQL via the swiyu-verifier management API; NuGet library, REST API and Docker.
     license: "MIT"
+  - name: ZeroProofly
+    github_id: magna-nz/zeroproofly
+    category: ssi-sdks
+    description: Zero-knowledge proofs of age and other yes/no facts for .NET, issuer and verifier. Works with the EU age verification app and Multipaz, and the verifier runs in Docker too.
+    license: "MIT"
   - name: ja4
     github_id: FoxIO-LLC/ja4
     category: pki
