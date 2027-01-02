@@ -169,10 +169,6 @@ projects:
     github_id: authzed/spicedb
     category: authorization
     dockerhub_id: authzed/spicedb
-  - name: warrant
-    github_id: warrant-dev/warrant
-    category: authorization
-    dockerhub_id: warrantdev/warrant
   - name: doorkeeper
     github_id: doorkeeper-gem/doorkeeper
     category: authentication
@@ -595,10 +591,6 @@ projects:
     github_id: decentralized-identity/bbs-signature
     category: specs
     labels: ["dif"]
-  - name: anoncreds
-    github_id: hyperledger/anoncreds-spec
-    category: specs
-    labels: ["hyperledger"]
   - name: fedfm
     github_id: fedidcg/FedCM
     category: specs
@@ -715,9 +707,6 @@ projects:
     github_id: oauth2-proxy/oauth2-proxy
     category: authentication
     dockerhub_id: quay.io/oauth2-proxy/oauth2-proxy
-  - name: ssi-to-oidc-bridge
-    github_id: gaia-x4plc-aad/ssi-to-oidc-bridge
-    category: ssi-sdks
   - name: procivis-one-wallet
     labels: ["w3c"]
     github_id: procivis/one-wallet
